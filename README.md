@@ -3,7 +3,7 @@
 Lessons, exercises, and starter files for the [Valley AI Club](https://valleyaiclub.org/)
 AI & data science workshop series, for students in grades 7–12.
 
-Each workshop has **1 hour of teaching** and **1 hour of hands-on office hours**.
+Each workshop is **2 hours** of teaching and hands-on practice.
 No coding experience is needed.
 
 ## Workshops
@@ -12,7 +12,7 @@ No coding experience is needed.
 |---|----------|---|
 | 1 | [Git and GitHub](01-github-and-website/) | Fri, Nov 6 |
 | 2 | [GitHub Profile and personal website](02-profile-and-website/) | Fri, Nov 20 |
-| 3 | Python, R & datasets | Coming soon |
+| 3 | [Python, R & datasets](03-python-r-datasets/) | Fri, Dec 4 |
 | 4 | Data wrangling | Coming soon |
 | 5 | Statistics & charts | Coming soon |
 | 6 | Your first model | Coming soon |
@@ -52,7 +52,7 @@ lives, and they become your portfolio.
 
 ## Getting help
 
-- **During a workshop:** raise your hand, or ask a mentor in office hours.
+- **During a workshop:** raise your hand, or ask a mentor.
   If you're stuck for more than 5 minutes, ask.
 - **Found a mistake or something unclear?** [Open an issue](https://github.com/valley-ai-club/workshops/issues/new)
   and tell us which page and what went wrong.
