@@ -1,0 +1,865 @@
+---
+title: "Workshop 3: Python, R & datasets"
+subtitle: "Valley AI Club"
+date: "December 4, 2026"
+date-format: "dddd, MMMM D, YYYY"
+format:
+  revealjs:
+    width: 1280
+    height: 720
+    slide-number: c/t
+    hash: true
+    embed-resources: true
+    code-line-numbers: false
+    auto-stretch: false
+    include-in-header:
+      text: "<style>.reveal pre code { max-height: 600px; }</style>"
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+```{r}
+#| include: false
+library(tidyverse)
+library(nycflights13)
+options(tibble.print_min = 5, width = 90, pillar.max_footer_lines = 2)
+theme_set(theme_gray(base_size = 16))
+
+# Every number typed on the slides or in the notes is checked against the data here.
+# If one is wrong, the render stops with an error.
+jobs <- read_csv("data/jobs.csv", show_col_types = FALSE)
+share <- function(t) round(jobs$exposure[jobs$title == t])
+tasks <- read_csv("data/tasks.csv", show_col_types = FALSE)
+by_month <- flights |> group_by(month) |> summarise(delay = mean(dep_delay, na.rm = TRUE))
+two_seaters <- filter(mpg, class == "2seater")
+class_hwy <- mpg |> group_by(class) |> summarise(hwy = round(mean(hwy), 1))
+air <- read_csv("data/reseda-air.csv", show_col_types = FALSE)
+dec <- filter(air, month == 12)
+ozone <- dec$daily_max_8h_ozone_ppb
+stopifnot(
+  share("Computer programmer") == 75, share("Graphic designer") == 37,
+  share("Statistician") == 21, share("Lawyer") == 17, share("Registered nurse") == 6,
+  share("Athlete") == 0, share("Musician or singer") == 0, share("Chef") == 0,
+  sum(jobs$exposure == 0) == 411, round(100 * mean(jobs$exposure == 0)) == 54,
+  share("Firefighter") == 0,
+  nrow(tasks) == 17778,
+  nrow(flights) == 336776,
+  nrow(filter(flights, month == 1, day == 1)) == 842,
+  is.na(mean(flights$dep_delay)),
+  round(mean(flights$dep_delay, na.rm = TRUE), 1) == 12.6,
+  nrow(drop_na(flights, dep_delay, arr_delay)) == 327346,
+  sum(is.na(flights$dep_delay)) == 8255,
+  by_month$month[which.max(by_month$delay)] == 7,
+  round(sort(by_month$delay, decreasing = TRUE)[1:3], 1) == c(21.7, 20.8, 16.6),
+  by_month$month[which.min(by_month$delay)] == 11,
+  round(min(by_month$delay), 1) == 5.4,
+  nrow(mpg) == 234, n_distinct(mpg$class) == 7,
+  nrow(two_seaters) == 5, all(two_seaters$model == "corvette"),
+  range(two_seaters$displ) == c(5.7, 7.0), range(two_seaters$hwy) == c(23, 26),
+  deframe(class_hwy)[c("compact", "subcompact", "midsize", "2seater", "minivan", "suv", "pickup")] ==
+    c(28.3, 28.1, 27.3, 24.8, 22.4, 18.1, 16.9),
+  nrow(dec) == 31, sum(is.na(ozone)) == 3,
+  sum(dec$observation_percent < 75, na.rm = TRUE) == 3,
+  round(mean(replace_na(ozone, 0)), 1) == 29.9,
+  round(mean(ozone, na.rm = TRUE), 1) == 33.1,
+  round(mean(ozone[!is.na(ozone) & dec$observation_percent >= 75]), 1) == 35.0
+)
+```
+
+```{python}
+#| include: false
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+# Set font sizes in plots
+sns.set(font_scale = 1.25)
+# Keep printed tables short enough to fit on a slide
+pd.set_option("display.max_columns", 6)
+pd.set_option("display.width", 80)
+pd.set_option("display.max_rows", 12)
+pd.set_option("display.min_rows", 2)
+```
+
+## Show us your webpage!
+
+Type **your-username.github.io** on the laptop.
+
+- What's on your page?
+- What will you add next?
+
+First names only.
+
+## AI and my dream job
+
+:::: {.columns}
+::: {.column width="38%"}
+How much of this job's work does AI already help with?
+
+You'll be able to build an app like this by the end of this module.
+:::
+::: {.column width="62%"}
+![](images/app-guess.png){fig-alt="The dream-job app: a student guessed 40% for computer programmer; the answer is 75%"}
+:::
+::::
+
+## Your turn
+
+1. Call out your dream job.
+2. Everyone guesses: how much of its work does AI already help with?
+3. We check.
+4. Share one thing that surprised you.
+
+## Where AI already helps {.smaller}
+
+| Job | AI already helps with | Share of the work |
+|:----|:----------------------|------------------:|
+| Computer programmer | Writing code (the highest of all jobs) | 75% |
+| Graphic designer | New images, logos and layouts | 37% |
+| Statistician | Trends; charts and tables | 21% |
+| Lawyer | Explaining laws; legal briefs | 17% |
+| Registered nurse | Recording symptoms, but not giving medicine | 6% |
+| Athlete, musician, chef, firefighter | Nothing yet | 0% |
+
+Each job is a list of tasks. In our data, one row is one task in one job: about 18,000 rows, added up for each job.
+
+::: aside
+Data: Anthropic Economic Index (Anthropic makes Claude) and U.S. Department of Labor job tasks and pay.
+:::
+
+## A dashboard built with high school students
+
+Two of the three people who built this were in high school.
+
+<https://bowenz.shinyapps.io/cgm_long-term_glycemic_patterns/>
+
+Which day of the week has the highest blood sugar?
+
+::: {.fragment}
+Sunday, in the Day of the week tab.
+:::
+
+## Papers with high school co-authors {.smaller}
+
+| Paper | What it asks | High school co-authors | What they did |
+|:------|:-------------|:----------------------:|:--------------|
+| [Diabetes, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10658063/) | Which blood sugar swings predict kidney problems? | 2 | Analyzed the data |
+| [PLOS Digital Health, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13395450/) | Do people who wear their glucose monitor steadily do better? | 3 | Analysis, charts and editing the paper |
+| [J Diabetes Sci Technol, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12104196/) | How does blood sugar change by time of day, weekday and season? | 3 | Two of them built the dashboard |
+| [arXiv, 2026 (submitted)](https://arxiv.org/abs/2609.11872) | Can big AI models and food photos predict blood sugar? | 4 | The paper doesn't say |
+
+## Example topics you can contribute {.smaller}
+
+- **Fireworks or wildfire: which made Reseda's air worse?** Smoke in 2025: 47 on New Year's Day, 41 on July 5, 13 the day after the January fires began. A normal day: 8.
+- **Who will use the new wildlife bridge over the 101?** It opened Dec 2. A coyote was the first big animal seen on it. AI can learn from 243,100 trail-camera photos.
+- **Why does the same cereal affect people differently?** Same Frosted Flakes breakfast: blood sugar went up 44 for one adult and 96 for another.
+- **Can AI guess blood sugar from a lunch photo?** The high schoolers' arXiv paper used this data. Photos plus nutrition facts cut the after-meal error by about 15%.
+- **Will hosting help Team USA in 2028?** 7 of 8 Summer Olympic hosts (1988–2016) won more medals than at the Games before. The one that didn't: the USA in 1996.
+- **Is the Valley getting hotter?** Pierce College hit 100° on about 21 days a year in the 1950s, and on 47 days a year in 2020–2025.
+
+## Write your guess
+
+I think \_\_\_\_\_\_\_\_\_\_ because \_\_\_\_\_\_\_\_\_\_.
+
+Want to go further? The American Statistical Association has a project contest: grades 7–12, teams of up to 4, due June 1.
+
+## If AI can write code, why learn this?
+
+::: {.fragment}
+AI can type the code. You still have to know what a good table looks like, spot what's wrong, and check the answer.
+:::
+
+## Study 1: high school math in Turkey
+
+[PNAS, 2025](https://doi.org/10.1073/pnas.2422633122): About 1,000 high school students practiced math. Some used AI, some didn't. Then everyone took a test without AI.
+
+| Compared with students who had no AI | Practice, with AI | Test, without AI |
+|---|---|---|
+| ChatGPT-style AI | 48% higher | 17% lower |
+| AI tutor that gives hints, not answers | 127% higher | about the same |
+
+::: {.fragment}
+The ChatGPT-style AI gave the right answer only 51% of the time.
+:::
+
+::: aside
+Numbers from Bastani et al., PNAS 2025, Table 1.
+:::
+
+## Study 2: learning to code {.smaller}
+
+[Anthropic, January 2026](https://www.anthropic.com/research/AI-assistance-coding-skills): 52 programmers learned a new Python library. Some used AI, some didn't. Then everyone took a quiz without AI.
+
+![](images/skill-formation-figure1.svg){width="990" fig-alt="Figure 1 of the paper. Left: two charts comparing the AI and No AI groups. Task time is about the same (about 23 minutes with AI and 25 without, p = 0.391). Quiz score is lower with AI (about 50% with AI and 65% without, p = 0.010). Right: AI usage patterns, quiz score against completion time. Generation-then-comprehension 86%, hybrid code-explanation 68% and conceptual inquiry 65% scored high. AI delegation 39%, progressive AI reliance 35% and iterative AI debugging 24% scored low."}
+
+::: aside
+Figure 1 from Shen and Tamkin, [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245) (arXiv, 2026), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Anthropic makes Claude.
+:::
+
+## A typical data science project
+
+![](images/data-science.png){width="600" fig-alt="Import, then Tidy, then a loop of Transform, Visualise and Model (Understand), then Communicate, all inside Program"}
+
+Today: Import, Tidy, Transform, Visualize.
+
+::: aside
+From Hua Zhou's notes. Figure from R for Data Science.
+:::
+
+## Tidy data
+
+There are three interrelated rules which make a dataset tidy:
+
+- Each variable must have its own column.
+- Each observation must have its own row.
+- Each value must have its own cell.
+
+![](images/tidy-1.png){width="880" fig-alt="Three copies of the TB table: arrows down each column (variables), arrows across each row (observations), and a circle on each cell (values)"}
+
+::: aside
+From Hua Zhou's notes, Import and Tidy Data. Figure from R for Data Science.
+:::
+
+## The dream-job app's data is tidy
+
+One row is one task in one job.
+
+```{r}
+read_csv("data/tasks.csv")
+```
+
+`soc` is the job's code: 11-1011 is chief executives. `penetration` is how much people already use AI for that task.
+
+## Which table is tidy? {.smaller}
+
+Same numbers in four layouts: TB cases and population in 3 countries, 1999 and 2000.
+
+:::: {.columns}
+::: {.column width="34%"}
+```{r}
+table1
+```
+
+::: {.fragment fragment-index=1}
+Example table1 is tidy.
+:::
+
+```{r}
+table3
+```
+
+::: {.fragment fragment-index=3}
+Example table3 is not tidy.
+:::
+:::
+::: {.column width="33%"}
+```{r}
+table2
+```
+
+::: {.fragment fragment-index=2}
+Example table2 is not tidy (?). Actually this long format can be useful for plotting in ggplot2.
+:::
+:::
+::: {.column width="33%"}
+```{r}
+table4a
+table4b
+```
+
+::: {.fragment fragment-index=4}
+table4a and table4b are not tidy.
+:::
+:::
+::::
+
+## Some practical decisions when ingesting data
+
+:::: {.columns}
+::: {.column width="45%"}
+- Are missing values parsed correctly?
+
+- Are data types parsed correctly? `chr` vs `fct`, date time, NA vs NaN.
+
+- Are there any duplicated rows?
+
+- Normalize variable/column names.
+:::
+::: {.column width="55%"}
+Example CSV data file:
+
+```{bash}
+head students.txt
+```
+
+Work with a partner: find 4 problems in this file.
+:::
+::::
+
+::: aside
+From Hua Zhou's notes, Import and Tidy Data. The names are made up.
+:::
+
+## Initial ingestion
+
+```{r}
+read_csv("students.txt") |>
+  print(width = Inf)
+```
+
+::: {.incremental}
+1. "N/A" is typed as text, not a real blank.
+2. "five" is a word, not a number, so `AGE` became text (`chr`).
+3. A blank age. Leave it missing. Don't guess.
+4. Messy column names: spaces, a dot, capital letters.
+:::
+
+## Improved ingestion
+
+```{r}
+#| output-location: fragment
+read_csv(
+  "students.txt",
+  na = c("N/A", ""),
+  show_col_types = FALSE
+  ) |>
+  # normalize variable name
+  janitor::clean_names() |>
+  # meal_plan: fct
+  mutate(meal_plan = factor(meal_plan)) |>
+  # parse age as integer
+  mutate(age = parse_number(if_else(age == "five", "5", age))) |>
+  print(width = Inf)
+```
+
+## Type along in R or Python
+
+- Google account: use Colab at [colab.research.google.com](https://colab.research.google.com). For R, choose Runtime > Change runtime type > R. Press Shift + Enter to run.
+- No Google account: use R at [webr.r-wasm.org/latest](https://webr.r-wasm.org/latest/). Type in the box at the top left, select the lines, and click Run.
+- For R, run this once:
+
+```{r}
+#| eval: false
+install.packages(c("tidyverse", "nycflights13"))
+library(tidyverse)
+library(nycflights13)
+```
+
+## nycflights13 data
+
+- Available from the nycflights13 package.
+- 336,776 flights that departed from New York City in 2013:
+
+::: {.panel-tabset}
+
+### R
+
+```{r}
+library("nycflights13")
+flights
+```
+
+### Python
+
+```{python}
+#| eval: false
+# In Colab: type it yourself, no AI suggestions
+!pip install nycflights13 "setuptools<81"
+from nycflights13 import flights
+flights
+```
+
+```{python}
+#| echo: false
+from nycflights13 import flights
+
+flights
+```
+
+:::
+
+## Filter rows with `filter()`
+
+- Flights on Jan 1st: how many left New York City that day?
+
+::: {.panel-tabset}
+
+### R
+
+```{r}
+#| output-location: fragment
+# same as filter(flights, month == 1 & day == 1)
+filter(flights, month == 1, day == 1)
+```
+
+### Python
+
+```{python}
+flights[(flights['month'] == 1) & (flights['day'] == 1)]
+```
+
+:::
+
+## Select columns with `select()`
+
+- Select columns by variable names: if we keep just 3 columns, how many rows are left?
+
+::: {.panel-tabset}
+
+### R
+
+```{r}
+#| output-location: fragment
+select(flights, year, month, day)
+```
+
+### Python
+
+```{python}
+flights[['year', 'month', 'day']]
+```
+
+:::
+
+## Summaries with `summarise()`
+
+- Mean of a variable: on average, how many minutes late did a flight leave?
+
+::: {.panel-tabset}
+
+### R
+
+```{r}
+#| output-location: fragment
+summarise(flights, delay = mean(dep_delay, na.rm = TRUE))
+```
+
+### Python
+
+```{python}
+flights.agg({'dep_delay': 'mean'})
+```
+
+:::
+
+## What does `na.rm = TRUE` do?
+
+- Some delays are blank (`NA`). What if we leave out `na.rm = TRUE`?
+
+```{r}
+#| output-location: fragment
+summarise(flights, delay = mean(dep_delay))
+```
+
+::: {.fragment}
+R gives `NA`, because some delays are blank. `na.rm = TRUE` tells R to skip them. pandas skips them without asking.
+:::
+
+## Drop the blanks with `drop_na()`
+
+- How many flights are left?
+
+::: {.panel-tabset}
+
+### R
+
+```{r}
+#| output-location: fragment
+not_cancelled <- flights |>
+  drop_na(dep_delay, arr_delay)
+not_cancelled
+```
+
+### Python
+
+```{python}
+not_cancelled = flights.dropna(subset = ['dep_delay', 'arr_delay'])
+not_cancelled
+```
+
+:::
+
+## Which month had the worst delays?
+
+::: {.panel-tabset}
+
+### R
+
+```{r}
+#| output-location: fragment
+flights |> group_by(month) |> summarise(delay = mean(dep_delay, na.rm = TRUE))
+```
+
+### Python
+
+```{python}
+flights.groupby('month').agg(delay = ('dep_delay', 'mean'))
+```
+
+:::
+
+## Same verbs, two languages {.smaller}
+
+| What you want | R | Python |
+|:--------------|:--|:-------|
+| Pick observations (rows) by their values | `filter()` | `flights[ ... ]` |
+| Pick variables (columns) by their names | `select()` | `flights[[ ... ]]` |
+| Collapse many values down to a single summary | `summarise()` | `.agg()` |
+| One summary for each group | `group_by()`, then `summarise()` | `.groupby()`, then `.agg()` |
+| Drop rows with blanks | `drop_na()` | `.dropna()` |
+
+::: aside
+Code from Hua Zhou's notes, Data Transformation With dplyr.
+:::
+
+## Done early? LA air
+
+- Which month had the worst ozone in Reseda in 2025?
+
+```{python}
+#| eval: false
+import pandas as pd
+air = pd.read_csv("https://aqs.epa.gov/aqsweb/airdata/daily_44201_2025.zip")
+reseda = air[air['Local Site Name'] == 'Reseda'].copy()
+reseda['month'] = pd.to_datetime(reseda['Date Local']).dt.month
+reseda.groupby('month')['1st Max Value'].mean()
+```
+
+This downloads a 4.6 MB file from the U.S. EPA with daily ozone from monitors across the country.
+
+::: {.fragment}
+August: about 0.064 parts per million (64 parts per billion).
+:::
+
+## Two AIs, one question
+
+We gave two AIs the same Reseda air data and asked: **What was the average ozone in December 2025?**
+
+- One AI said **35.0** parts per billion.
+- The other AI said **33.1** parts per billion.
+
+::: {.fragment}
+Both did the math right, but one answer is still wrong. Which one?
+:::
+
+## Find the mistake
+
+`observation_percent` is how much of the day was measured.
+
+```{r}
+#| output-location: fragment
+air <- read_csv("data/reseda-air.csv")
+dec <- filter(air, month == 12)
+dec |>
+  filter(is.na(daily_max_8h_ozone_ppb) | observation_percent < 75) |>
+  select(date, daily_max_8h_ozone_ppb, observation_percent)
+```
+
+::: {.fragment}
+The other 25 days in December were at least 75% measured.
+:::
+
+## Three ways to average December
+
+```{r}
+#| output-location: fragment
+# 1. Count blanks as 0
+summarise(dec, ozone = mean(replace_na(daily_max_8h_ozone_ppb, 0)))
+```
+
+```{r}
+#| output-location: fragment
+# 2. Skip blanks
+summarise(dec, ozone = mean(daily_max_8h_ozone_ppb, na.rm = TRUE))
+```
+
+```{r}
+#| output-location: fragment
+# 3. Skip blanks and days measured less than 75%
+filter(dec, observation_percent >= 75) |>
+  summarise(ozone = mean(daily_max_8h_ozone_ppb))
+```
+
+## What studies found {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+**High school math in Turkey**
+
+[PNAS, 2025](https://doi.org/10.1073/pnas.2422633122)
+
+- About 1,000 high school students practiced math with AI.
+- Their practice scores were 48% higher.
+- On a test without AI, they scored 17% lower than students who never had it.
+- An AI tutor that gave hints, not answers, mostly avoided the drop.
+:::
+::: {.column width="50%"}
+**Learning to code**
+
+[Anthropic, January 2026](https://www.anthropic.com/research/AI-assistance-coding-skills)
+
+- 52 programmers learned a new coding tool.
+- Quiz scores: 50% with AI, 65% by hand.
+- The biggest gap was debugging: finding and fixing mistakes.
+- People who asked the AI "why" did better.
+- Anthropic makes Claude.
+:::
+::::
+
+::: {.fragment}
+**Use AI like a tutor, not an answer machine.** You can only catch its mistakes if you know how the work is done.
+:::
+
+## `mpg` data
+
+- `mpg` data is available from the `ggplot2` package:
+- `displ`: engine size, in liters. `hwy`: highway fuel efficiency, in mile per gallon (mpg).
+
+::: {.panel-tabset}
+
+### R
+
+```{r}
+mpg |> print(width = Inf)
+```
+
+### Python
+
+```{python}
+#| eval: false
+!pip install plotnine
+from plotnine.data import mpg
+mpg
+```
+
+```{python}
+#| echo: false
+from plotnine.data import mpg
+
+mpg
+```
+
+:::
+
+## Scatter plot
+
+- `hwy` vs `displ`. Sketch your guess first: as engines get bigger, what happens to `hwy`?
+
+::: {.panel-tabset}
+
+### R
+
+```{r}
+#| output-location: fragment
+#| fig-width: 8
+#| fig-height: 3.2
+ggplot(data = mpg) +
+  geom_point(mapping = aes(x = displ, y = hwy))
+```
+
+### Python
+
+```{python}
+#| output-location: column
+#| out-height: 330px
+sns.relplot(
+  data = mpg,
+  kind = "scatter",
+  x = "displ",
+  y = "hwy"
+);
+plt.show()
+```
+
+:::
+
+## Color of points
+
+- Color points according to `class`: which dots break the pattern?
+
+::: {.panel-tabset}
+
+### R
+
+```{r}
+#| output-location: fragment
+#| fig-width: 9
+#| fig-height: 3.6
+ggplot(data = mpg) +
+  geom_point(mapping = aes(x = displ, y = hwy, color = class))
+```
+
+### Python
+
+```{python}
+#| output-location: column
+#| out-height: 330px
+sns.relplot(
+  data = mpg,
+  kind = "scatter",
+  x = "displ",
+  y = "hwy",
+  hue = "class"
+);
+plt.show()
+```
+
+:::
+
+## The 5 two-seaters
+
+```{r}
+#| output-location: fragment
+mpg |>
+  filter(class == "2seater") |>
+  select(manufacturer, model, displ, hwy)
+```
+
+::: {.fragment}
+All 5 are Chevrolet Corvettes: big engines (5.7 to 7.0 liters), but 23 to 26 miles per gallon on the highway. Why? They're light sports cars.
+:::
+
+## Columns become parts of the chart
+
+- An aesthetic maps data to a specific feature of plot.
+- Car chart: `displ` is across, `hwy` is up, `class` is the color.
+- Job galaxy: `exposure` (how much AI helps) is across, `field` is the color.
+
+```{r}
+#| fig-width: 10
+#| fig-height: 3.1
+jobs <- read_csv("data/jobs.csv")
+ggplot(data = jobs) + 
+  geom_point(mapping = aes(x = exposure, y = dot_y, color = field))
+```
+
+## Done early? Facets {.smaller}
+
+- Facets divide a plot into subplots based on the values of one or more discrete variables.
+- A subplot for each car type:
+
+::: {.panel-tabset}
+
+### R
+
+```{r}
+#| output-location: fragment
+#| fig-width: 10
+#| fig-height: 3.6
+ggplot(data = mpg) +
+  geom_point(mapping = aes(x = displ, y = hwy)) +
+  facet_wrap(~ class, nrow = 2)
+```
+
+### Python
+
+```{python}
+#| output-location: column
+#| out-width: 100%
+sns.relplot(
+  data = mpg,
+  kind = "scatter",
+  x = "displ",
+  y = "hwy",
+  # Variables that define subsets to plot on different facets
+  col = "class",
+  col_wrap = 4
+);
+plt.show()
+```
+
+:::
+
+## Homework: install R and RStudio
+
+- R runs the code. RStudio is the app where you write it.
+- Install R first, then RStudio.
+- If your computer asks for a password, ask a parent.
+- Have a Chromebook or school laptop, or RStudio won't install? Use Posit Cloud ([posit.cloud](https://posit.cloud)), which is RStudio in your web browser. It's free, for ages 13 and up.
+- Can't install yet? Practice R in Colab or at [webr.r-wasm.org/latest](https://webr.r-wasm.org/latest/).
+
+## Install R
+
+Download and install R v4.5.2 or later at <https://cran.rstudio.com>.
+
+::: {.panel-tabset}
+
+### Mac
+
+- Click "Download R for macOS".
+- Mac users be aware that `R-x.x.x-arm64.pkg` is for Apple Silicon CPUs (M1/M2/M3 and newer) and `R-x.x.x-x86_64.pkg` is for Intel CPUs.
+- To check which chip you have, go to Apple menu > About This Mac. "Chip: Apple M…" means Apple Silicon.
+- If the Mac asks to let Installer use your Downloads folder, click Allow.
+
+### Windows
+
+- Click "Download R for Windows", then "install R for the first time", then "Download R-4.6.2 for Windows".
+- Open the file and keep the default choices.
+
+:::
+
+::: aside
+From Hua Zhou's notes, Lab 1.
+:::
+
+## Install RStudio {.smaller}
+
+:::: {.columns}
+
+::: {.column width="56%"}
+- Download and install RStudio Desktop v2025.09 or later at [docs.posit.co/ide/user/download.html](https://docs.posit.co/ide/user/download.html). Get RStudio, not Positron, because the page offers both.
+- Mac: open the file and drag RStudio into Applications. Windows: open the file and keep the default choices.
+- Then change one setting so RStudio starts fresh each time: In RStudio Desktop, go to `Tools` -> `Global Options...` -> `General` -> `Basic` tab -> Untick `Restore .RData into workspace at startup:` and set `Save workspace to .RData on exit:` to `Never`.
+:::
+
+::: {.column width="44%"}
+![](images/rstudio_global_options.png){width="440" fig-alt="RStudio's Global Options window, General section, Basic tab. The Workspace settings are circled: Restore .RData into workspace at startup is unticked, and Save workspace to .RData on exit is set to Never."}
+:::
+
+::::
+
+::: aside
+From Hua Zhou's notes, Lab 1.
+:::
+
+## Check that it works
+
+In RStudio's Console, type each line and press Enter:
+
+```{r}
+#| eval: false
+install.packages("tidyverse")
+library(tidyverse)
+ggplot(data = mpg) + 
+  geom_point(mapping = aes(x = displ, y = hwy))
+```
+
+```{r}
+#| echo: false
+#| fig-width: 6
+#| fig-height: 2.4
+ggplot(data = mpg) + 
+  geom_point(mapping = aes(x = displ, y = hwy))
+```
+
+- `install.packages()` takes a few minutes, and you only do it once.
+- Stuck? Take a photo of the error message and bring it next time.
+
+## Today you did four of the six steps {.smaller}
+
+A typical data science project:
+
+![](images/data-science.png){width="500" fig-alt="Import, then Tidy, then a loop of Transform, Visualise and Model (Understand), then Communicate, all inside Program"}
+
+| ✓ Import: the flights and the cars
+| ✓ Tidy: the TB tables and students.txt
+| ✓ Transform: `filter()`, `select()`, `summarise()`, `group_by()`
+| ✓ Visualize: the car charts
+
+Coming up: build your own app. This week: install R and RStudio, and add your chart to your webpage.
+
+::: aside
+Adapted from Hua Zhou's course notes. Copyright (c) 2025 ucla-biostat-203b, [MIT License](https://github.com/ucla-biostat-203b/2026winter/blob/main/LICENSE). Figure from R for Data Science.
+:::

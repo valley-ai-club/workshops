@@ -1,0 +1,757 @@
+soc,title,official_title,exposure,field,dot_x,dot_y,pay,pay_note,job_zone,school,popular
+11-1011,CEO,Chief Executives,3.33,"Business, law & office",3.33,-9.736,189600,a year,5,"Usually more school after college, like a master's, medical or law degree",TRUE
+11-1021,General and Operations Managers,General and Operations Managers,13.78,"Business, law & office",13.78,-3.84,100930,a year,4,Usually a 4-year college degree,FALSE
+11-1031,Legislators,Legislators,0,"Business, law & office",-0.8,5.5,24670,a year,4,Usually a 4-year college degree,FALSE
+11-2011,Advertising and Promotions Managers,Advertising and Promotions Managers,17.31,"Business, law & office",17.31,2.977,117130,a year,4,Usually a 4-year college degree,FALSE
+11-2021,Marketing Managers,Marketing Managers,31.95,"Business, law & office",31.95,-1.28,134290,a year,4,Usually a 4-year college degree,FALSE
+11-2022,Sales Managers,Sales Managers,4.33,"Business, law & office",4.33,-10.144,124220,a year,4,Usually a 4-year college degree,FALSE
+11-2032,Public Relations Managers,Public Relations Managers,23.15,"Business, law & office",23.15,-2.015,NA,not in our pay data,4,Usually a 4-year college degree,FALSE
+11-3012,Administrative Services Managers,Administrative Services Managers,0,"Business, law & office",-0.8,14.5,96180,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+11-3013,Facilities Managers,Facilities Managers,13.45,"Business, law & office",13.45,2.878,NA,not in our pay data,3,"Usually job training, trade school or a 2-year degree",FALSE
+11-3021,Computer and Information Systems Managers,Computer and Information Systems Managers,15.59,"Business, law & office",15.59,0.812,142530,a year,4,Usually a 4-year college degree,FALSE
+11-3031,Financial Managers,Financial Managers,39.07,"Business, law & office",39.07,0.121,127990,a year,4,Usually a 4-year college degree,FALSE
+11-3051,Industrial Production Managers,Industrial Production Managers,1.32,"Business, law & office",1.32,-5.832,103380,a year,4,Usually a 4-year college degree,FALSE
+11-3061,Purchasing Managers,Purchasing Managers,20.04,"Business, law & office",20.04,-2.332,118940,a year,4,Usually a 4-year college degree,FALSE
+11-3071,"Transportation, Storage, and Distribution Managers","Transportation, Storage, and Distribution Managers",9.56,"Business, law & office",9.56,-5.186,94730,a year,4,Usually a 4-year college degree,FALSE
+11-3111,Compensation and Benefits Managers,Compensation and Benefits Managers,0,"Business, law & office",-0.8,13.5,121010,a year,4,Usually a 4-year college degree,FALSE
+11-3121,Human Resources Managers,Human Resources Managers,0,"Business, law & office",-1.666,14,113300,a year,4,Usually a 4-year college degree,FALSE
+11-3131,Training and Development Managers,Training and Development Managers,37.77,"Business, law & office",37.77,0,111340,a year,4,Usually a 4-year college degree,FALSE
+11-9013,"Farmers, Ranchers, and Other Agricultural Managers","Farmers, Ranchers, and Other Agricultural Managers",0,"Business, law & office",-0.8,9.5,67950,a year,4,Usually a 4-year college degree,FALSE
+11-9021,Construction Managers,Construction Managers,11.86,"Business, law & office",11.86,3.245,93370,a year,4,Usually a 4-year college degree,FALSE
+11-9031,"Education and Childcare Administrators, Preschool and Daycare","Education and Childcare Administrators, Preschool and Daycare",3.95,"Business, law & office",3.95,-6.166,47940,a year,4,Usually a 4-year college degree,FALSE
+11-9032,"Education Administrators, Kindergarten through Secondary","Education Administrators, Kindergarten through Secondary",5.25,"Business, law & office",5.25,7.355,95310,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+11-9033,"Education Administrators, Postsecondary","Education Administrators, Postsecondary",6.44,"Business, law & office",6.44,0.964,94340,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+11-9041,Architectural and Engineering Managers,Architectural and Engineering Managers,3.06,"Business, law & office",3.06,-6.751,140760,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+11-9051,Food Service Managers,Food Service Managers,0,"Business, law & office",-0.8,8.5,54240,a year,2,Usually a high school diploma,FALSE
+11-9071,Gambling Managers,Gambling Managers,0,"Business, law & office",-1.666,15,74700,a year,2,Usually a high school diploma,FALSE
+11-9081,Lodging Managers,Lodging Managers,12.15,"Business, law & office",12.15,-4.115,53390,a year,4,Usually a 4-year college degree,FALSE
+11-9111,Medical and Health Services Managers,Medical and Health Services Managers,6.59,"Business, law & office",6.59,-8.348,99730,a year,4,Usually a 4-year college degree,FALSE
+11-9121,Natural Sciences Managers,Natural Sciences Managers,6.13,"Business, law & office",6.13,-0.076,123860,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+11-9131,Postmasters and Mail Superintendents,Postmasters and Mail Superintendents,0,"Business, law & office",-2.532,11.5,75970,a year,2,Usually a high school diploma,FALSE
+11-9141,"Property, Real Estate, and Community Association Managers","Property, Real Estate, and Community Association Managers",16.53,"Business, law & office",16.53,1.154,58340,a year,4,Usually a 4-year college degree,FALSE
+11-9151,Social and Community Service Managers,Social and Community Service Managers,18.08,"Business, law & office",18.08,1.136,65320,a year,4,Usually a 4-year college degree,FALSE
+11-9161,Emergency Management Directors,Emergency Management Directors,0,"Business, law & office",-0.8,11.5,74420,a year,4,Usually a 4-year college degree,FALSE
+11-9171,Funeral Home Managers,Funeral Home Managers,1.08,"Business, law & office",1.08,2.86,NA,not in our pay data,3,"Usually job training, trade school or a 2-year degree",FALSE
+11-9179,"Personal Service Managers, All Other","Personal Service Managers, All Other",12.44,"Business, law & office",12.44,4.059,NA,not in our pay data,4,Usually a 4-year college degree,FALSE
+11-9199,"Managers, All Other","Managers, All Other",6.86,"Business, law & office",6.86,-4.743,107480,a year,4,Usually a 4-year college degree,FALSE
+13-1011,"Agents and Business Managers of Artists, Performers, and Athletes","Agents and Business Managers of Artists, Performers, and Athletes",11.8,"Business, law & office",11.8,2.246,66040,a year,4,Usually a 4-year college degree,FALSE
+13-1031,"Claims Adjusters, Examiners, and Investigators","Claims Adjusters, Examiners, and Investigators",8.18,"Business, law & office",8.18,6.929,65900,a year,4,Usually a 4-year college degree,FALSE
+13-1032,"Insurance Appraisers, Auto Damage","Insurance Appraisers, Auto Damage",0,"Business, law & office",-0.8,6.5,62520,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+13-1041,Compliance Officers,Compliance Officers,12.11,"Business, law & office",12.11,-3.116,68860,a year,4,Usually a 4-year college degree,FALSE
+13-1051,Cost Estimators,Cost Estimators,0,"Business, law & office",-0.8,12.5,64040,a year,4,Usually a 4-year college degree,FALSE
+13-1071,Human Resources Specialists,Human Resources Specialists,40.34,"Business, law & office",40.34,0,60880,a year,4,Usually a 4-year college degree,FALSE
+13-1074,Farm Labor Contractors,Farm Labor Contractors,0,"Business, law & office",-0.8,10.5,46150,a year,2,Usually a high school diploma,FALSE
+13-1075,Labor Relations Specialists,Labor Relations Specialists,0,"Business, law & office",-1.666,13,67790,a year,4,Usually a 4-year college degree,FALSE
+13-1081,Logisticians,Logisticians,15.71,"Business, law & office",15.71,-2.419,74600,a year,4,Usually a 4-year college degree,FALSE
+13-1111,Management Analysts,Management Analysts,24.35,"Business, law & office",24.35,3.265,83610,a year,4,Usually a 4-year college degree,FALSE
+13-1121,"Meeting, Convention, and Event Planners","Meeting, Convention, and Event Planners",10.23,"Business, law & office",10.23,8.112,49370,a year,4,Usually a 4-year college degree,FALSE
+13-1131,Fundraisers,Fundraisers,4.66,"Business, law & office",4.66,4.419,56950,a year,4,Usually a 4-year college degree,FALSE
+13-1141,"Compensation, Benefits, and Job Analysis Specialists","Compensation, Benefits, and Job Analysis Specialists",6.49,"Business, law & office",6.49,-2.74,63000,a year,4,Usually a 4-year college degree,FALSE
+13-1151,Training and Development Specialists,Training and Development Specialists,27.93,"Business, law & office",27.93,2.019,60870,a year,4,Usually a 4-year college degree,FALSE
+13-1161,Market Research Analysts and Marketing Specialists,Market Research Analysts and Marketing Specialists,64.83,"Business, law & office",64.83,0,63120,a year,4,Usually a 4-year college degree,FALSE
+13-1199,"Business Operations Specialists, All Other","Business Operations Specialists, All Other",18.46,"Business, law & office",18.46,0.198,70530,a year,4,Usually a 4-year college degree,FALSE
+13-2011,Accountants and Auditors,Accountants and Auditors,34.78,"Business, law & office",34.78,0.217,70500,a year,4,Usually a 4-year college degree,FALSE
+13-2031,Budget Analysts,Budget Analysts,6.72,"Business, law & office",6.72,-10.341,76220,a year,4,Usually a 4-year college degree,FALSE
+13-2041,Credit Analysts,Credit Analysts,16.85,"Business, law & office",16.85,-1.968,71520,a year,4,Usually a 4-year college degree,FALSE
+13-2051,Financial and Investment Analysts,Financial and Investment Analysts,57.16,"Business, law & office",57.16,0,85660,a year,4,Usually a 4-year college degree,FALSE
+13-2052,Personal Financial Advisors,Personal Financial Advisors,35.04,"Business, law & office",35.04,1.182,88890,a year,4,Usually a 4-year college degree,FALSE
+13-2053,Insurance Underwriters,Insurance Underwriters,6.25,"Business, law & office",6.25,-7.407,69380,a year,4,Usually a 4-year college degree,FALSE
+13-2054,Financial Risk Specialists,Financial Risk Specialists,26.49,"Business, law & office",26.49,-1.953,NA,not in our pay data,4,Usually a 4-year college degree,FALSE
+13-2061,Financial Examiners,Financial Examiners,4.28,"Business, law & office",4.28,-9.145,80180,a year,4,Usually a 4-year college degree,FALSE
+13-2071,Credit Counselors,Credit Counselors,23.41,"Business, law & office",23.41,2.865,45180,a year,4,Usually a 4-year college degree,FALSE
+13-2072,Loan Officers,Loan Officers,18.57,"Business, law & office",18.57,-2.336,63040,a year,4,Usually a 4-year college degree,FALSE
+13-2081,"Tax Examiners and Collectors, and Revenue Agents","Tax Examiners and Collectors, and Revenue Agents",2.75,"Business, law & office",2.75,-1.416,54440,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+13-2082,Tax Preparers,Tax Preparers,12.83,"Business, law & office",12.83,0,39390,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+13-2099,"Financial Specialists, All Other","Financial Specialists, All Other",22.02,"Business, law & office",22.02,1.478,70280,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+15-1211,Computer Systems Analysts,Computer Systems Analysts,27.63,Tech & math,27.63,1.065,88740,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+15-1212,Information Security Analysts,Information Security Analysts,48.59,Tech & math,48.59,0.048,98350,a year,4,Usually a 4-year college degree,FALSE
+15-1221,Computer and Information Research Scientists,Computer and Information Research Scientists,34.04,Tech & math,34.04,-0.456,118370,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+15-1231,Computer Network Support Specialists,Computer Network Support Specialists,28.67,Tech & math,28.67,0.921,62770,a year,4,Usually a 4-year college degree,FALSE
+15-1232,Computer User Support Specialists,Computer User Support Specialists,46.85,Tech & math,46.85,-0.6,50980,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+15-1241,Computer Network Architects,Computer Network Architects,19.87,Tech & math,19.87,0.048,109020,a year,4,Usually a 4-year college degree,FALSE
+15-1242,Database Administrators,Database Administrators,33.15,Tech & math,33.15,0,90070,a year,4,Usually a 4-year college degree,FALSE
+15-1243,Database Architects,Database Architects,57.87,Tech & math,57.87,0.704,90270,a year,4,Usually a 4-year college degree,FALSE
+15-1244,Network and Computer Systems Administrators,Network and Computer Systems Administrators,33.73,Tech & math,33.73,0.815,82050,a year,4,Usually a 4-year college degree,FALSE
+15-1251,Computer programmer,Computer Programmers,74.51,Tech & math,74.51,0,84280,a year,4,Usually a 4-year college degree,TRUE
+15-1252,Software developer,Software Developers,28.8,Tech & math,28.8,-0.854,103620,a year,4,Usually a 4-year college degree,TRUE
+15-1253,Software Quality Assurance Analysts and Testers,Software Quality Assurance Analysts and Testers,51.95,Tech & math,51.95,0.28,NA,not in our pay data,4,Usually a 4-year college degree,FALSE
+15-1254,Web developer,Web Developers,48.02,Tech & math,48.02,1.02,69430,a year,3,"Usually job training, trade school or a 2-year degree",TRUE
+15-1255,"Web, app or video game designer",Web and Digital Interface Designers,24.9,Tech & math,24.9,0.418,NA,not in our pay data,4,Usually a 4-year college degree,TRUE
+15-1299,"Computer Occupations, All Other","Computer Occupations, All Other",31.06,Tech & math,31.06,-3.59,90270,a year,4,Usually a 4-year college degree,FALSE
+15-2011,Actuaries,Actuaries,5.39,Tech & math,5.39,-1.218,102880,a year,4,Usually a 4-year college degree,FALSE
+15-2021,Mathematicians,Mathematicians,42.41,Tech & math,42.41,0,101900,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+15-2031,Operations Research Analysts,Operations Research Analysts,42.88,Tech & math,42.88,0.883,83390,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+15-2041,Statistician,Statisticians,21.07,Tech & math,21.07,-1.507,87780,a year,5,"Usually more school after college, like a master's, medical or law degree",TRUE
+15-2051,Data scientist,Data Scientists,46.05,Tech & math,46.05,0,NA,not in our pay data,4,Usually a 4-year college degree,TRUE
+15-2099,"Mathematical Science Occupations, All Other","Mathematical Science Occupations, All Other",47.93,Tech & math,47.93,-0.703,57190,a year,4,Usually a 4-year college degree,FALSE
+17-1011,Architect,"Architects, Except Landscape and Naval",7.84,Science & engineering,7.84,-3.921,79380,a year,5,"Usually more school after college, like a master's, medical or law degree",TRUE
+17-1012,Landscape Architects,Landscape Architects,0,Science & engineering,-6.862,10,68230,a year,4,Usually a 4-year college degree,FALSE
+17-1021,Cartographers and Photogrammetrists,Cartographers and Photogrammetrists,8,Science & engineering,8,0.638,64430,a year,4,Usually a 4-year college degree,FALSE
+17-1022,Surveyors,Surveyors,0.22,Science & engineering,0.22,0,62580,a year,4,Usually a 4-year college degree,FALSE
+17-2011,Aerospace engineer,Aerospace Engineers,7.53,Science & engineering,7.53,5.038,115220,a year,4,Usually a 4-year college degree,TRUE
+17-2021,Agricultural Engineers,Agricultural Engineers,0,Science & engineering,-2.532,4.5,77110,a year,4,Usually a 4-year college degree,FALSE
+17-2031,Biomedical engineer,Bioengineers and Biomedical Engineers,13.28,Science & engineering,13.28,0.893,88550,a year,4,Usually a 4-year college degree,TRUE
+17-2041,Chemical Engineers,Chemical Engineers,0,Science & engineering,-5.13,9,104910,a year,4,Usually a 4-year college degree,FALSE
+17-2051,Civil Engineers,Civil Engineers,0.81,Science & engineering,0.81,-2.908,86640,a year,4,Usually a 4-year college degree,FALSE
+17-2061,Computer Hardware Engineers,Computer Hardware Engineers,14.53,Science & engineering,14.53,-1.006,114600,a year,4,Usually a 4-year college degree,FALSE
+17-2071,Electrical Engineers,Electrical Engineers,5.9,Science & engineering,5.9,3.811,96640,a year,4,Usually a 4-year college degree,FALSE
+17-2072,"Electronics Engineers, Except Computer","Electronics Engineers, Except Computer",9.99,Science & engineering,9.99,-2.664,102700,a year,4,Usually a 4-year college degree,FALSE
+17-2081,Environmental Engineers,Environmental Engineers,3.58,Science & engineering,3.58,-0.52,87620,a year,4,Usually a 4-year college degree,FALSE
+17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors","Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",0,Science & engineering,-7.728,11.5,89130,a year,4,Usually a 4-year college degree,FALSE
+17-2112,Industrial Engineers,Industrial Engineers,3.67,Science & engineering,3.67,-1.808,87040,a year,4,Usually a 4-year college degree,FALSE
+17-2121,Marine Engineers and Naval Architects,Marine Engineers and Naval Architects,3.58,Science & engineering,3.58,1.285,92560,a year,4,Usually a 4-year college degree,FALSE
+17-2131,Materials Engineers,Materials Engineers,0,Science & engineering,-5.996,8.5,92390,a year,4,Usually a 4-year college degree,FALSE
+17-2141,Mechanical Engineers,Mechanical Engineers,8.13,Science & engineering,8.13,-0.436,87370,a year,4,Usually a 4-year college degree,FALSE
+17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers","Mining and Geological Engineers, Including Mining Safety Engineers",0,Science & engineering,-2.532,3.5,92250,a year,4,Usually a 4-year college degree,FALSE
+17-2161,Nuclear Engineers,Nuclear Engineers,0,Science & engineering,-5.13,7,107600,a year,4,Usually a 4-year college degree,FALSE
+17-2171,Petroleum Engineers,Petroleum Engineers,0,Science & engineering,-8.594,11,137170,a year,4,Usually a 4-year college degree,FALSE
+17-2199,"Engineers, All Other","Engineers, All Other",6.59,Science & engineering,6.59,8.728,96980,a year,4,Usually a 4-year college degree,FALSE
+17-3011,Architectural and Civil Drafters,Architectural and Civil Drafters,0,Science & engineering,-4.264,7.5,54920,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+17-3012,Electrical and Electronics Drafters,Electrical and Electronics Drafters,8.89,Science & engineering,8.89,-2.27,60070,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+17-3013,Mechanical Drafters,Mechanical Drafters,0,Science & engineering,-8.594,12,55920,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+17-3021,Aerospace Engineering and Operations Technologists and Technicians,Aerospace Engineering and Operations Technologists and Technicians,0,Science & engineering,-1.666,3,67010,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+17-3022,Civil Engineering Technologists and Technicians,Civil Engineering Technologists and Technicians,7.76,Science & engineering,7.76,3.673,52580,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+17-3023,Electrical and Electronic Engineering Technologists and Technicians,Electrical and Electronic Engineering Technologists and Technicians,2.02,Science & engineering,2.02,3.202,64330,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+17-3024,Electro-Mechanical and Mechatronics Technologists and Technicians,Electro-Mechanical and Mechatronics Technologists and Technicians,0,Science & engineering,-6.862,12,57790,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+17-3025,Environmental Engineering Technologists and Technicians,Environmental Engineering Technologists and Technicians,10.29,Science & engineering,10.29,-3.618,50560,a year,4,Usually a 4-year college degree,FALSE
+17-3026,Industrial Engineering Technologists and Technicians,Industrial Engineering Technologists and Technicians,0,Science & engineering,-3.398,5,55460,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+17-3027,Mechanical Engineering Technologists and Technicians,Mechanical Engineering Technologists and Technicians,6.83,Science & engineering,6.83,3.305,56250,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+17-3029,"Engineering Technologists and Technicians, Except Drafters, All Other","Engineering Technologists and Technicians, Except Drafters, All Other",0,Science & engineering,-7.728,12.5,63200,a year,2,Usually a high school diploma,FALSE
+17-3031,Surveying and Mapping Technicians,Surveying and Mapping Technicians,0,Science & engineering,-7.728,9.5,44380,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+19-1011,Animal Scientists,Animal Scientists,0,Science & engineering,-3.398,6,58380,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-1012,Food Scientists and Technologists,Food Scientists and Technologists,0,Science & engineering,-5.996,9.5,65300,a year,4,Usually a 4-year college degree,FALSE
+19-1013,Soil and Plant Scientists,Soil and Plant Scientists,5.13,Science & engineering,5.13,-0.253,63950,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-1021,Biochemists and Biophysicists,Biochemists and Biophysicists,7.56,Science & engineering,7.56,-5.458,93280,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-1022,Microbiologists,Microbiologists,9.69,Science & engineering,9.69,-6.178,71650,a year,4,Usually a 4-year college degree,FALSE
+19-1023,Wildlife biologist,Zoologists and Wildlife Biologists,6.06,Science & engineering,6.06,-6.425,63420,a year,4,Usually a 4-year college degree,TRUE
+19-1029,"Biological Scientists, All Other","Biological Scientists, All Other",24.52,Science & engineering,24.52,4.25,79590,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-1031,Conservation Scientists,Conservation Scientists,0,Science & engineering,-5.996,10.5,61310,a year,4,Usually a 4-year college degree,FALSE
+19-1032,Foresters,Foresters,0,Science & engineering,-4.264,6.5,61410,a year,4,Usually a 4-year college degree,FALSE
+19-1041,Epidemiologists,Epidemiologists,0,Science & engineering,-6.862,11,69660,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-1042,"Medical Scientists, Except Epidemiologists","Medical Scientists, Except Epidemiologists",3.81,Science & engineering,3.81,-11.653,84810,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-2011,Astronomers,Astronomers,38.49,Science & engineering,38.49,-0.694,105680,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-2012,Physicists,Physicists,27.27,Science & engineering,27.27,-0.735,120950,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-2021,Atmospheric and Space Scientists,Atmospheric and Space Scientists,3.8,Science & engineering,3.8,10.659,94110,a year,4,Usually a 4-year college degree,FALSE
+19-2031,Chemists,Chemists,26.14,Science & engineering,26.14,0.999,76890,a year,4,Usually a 4-year college degree,FALSE
+19-2032,Materials Scientists,Materials Scientists,18.43,Science & engineering,18.43,-1.346,99800,a year,4,Usually a 4-year college degree,FALSE
+19-2041,"Environmental Scientists and Specialists, Including Health","Environmental Scientists and Specialists, Including Health",5.48,Science & engineering,5.48,0.684,71130,a year,4,Usually a 4-year college degree,FALSE
+19-2042,"Geoscientists, Except Hydrologists and Geographers","Geoscientists, Except Hydrologists and Geographers",4.3,Science & engineering,4.3,9.178,91130,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-2043,Hydrologists,Hydrologists,7.48,Science & engineering,7.48,2.39,79370,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-2099,"Physical Scientists, All Other","Physical Scientists, All Other",3.79,Science & engineering,3.79,-2.8,107230,a year,4,Usually a 4-year college degree,FALSE
+19-3011,Economists,Economists,24.18,Science & engineering,24.18,-2.513,104340,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-3022,Survey Researchers,Survey Researchers,43.16,Science & engineering,43.16,1.843,57700,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-3032,Industrial-Organizational Psychologists,Industrial-Organizational Psychologists,15.77,Science & engineering,15.77,2.804,97260,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-3033,Psychologist,Clinical and Counseling Psychologists,5.91,Science & engineering,5.91,-4.431,76990,a year,5,"Usually more school after college, like a master's, medical or law degree",TRUE
+19-3034,School Psychologists,School Psychologists,4.67,Science & engineering,4.67,10.107,76990,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-3039,"Psychologists, All Other","Psychologists, All Other",0,Science & engineering,-5.996,7.5,100770,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-3041,Sociologists,Sociologists,38.33,Science & engineering,38.33,0.828,82050,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-3051,Urban and Regional Planners,Urban and Regional Planners,9.59,Science & engineering,9.59,5.202,73050,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-3091,Anthropologists and Archeologists,Anthropologists and Archeologists,13.54,Science & engineering,13.54,3.874,62410,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-3092,Geographers,Geographers,10.96,Science & engineering,10.96,-1.525,80300,a year,4,Usually a 4-year college degree,FALSE
+19-3093,Historians,Historians,2.8,Science & engineering,2.8,-2.414,61140,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-3094,Political Scientists,Political Scientists,45.2,Science & engineering,45.2,0.987,117570,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+19-3099,"Social Scientists and Related Workers, All Other","Social Scientists and Related Workers, All Other",3.27,Science & engineering,3.27,8.778,81340,a year,4,Usually a 4-year college degree,FALSE
+19-4012,Agricultural Technicians,Agricultural Technicians,0.58,Science & engineering,0.58,0.933,40860,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+19-4013,Food Science Technicians,Food Science Technicians,20.38,Science & engineering,20.38,-3.272,40860,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+19-4021,Biological Technicians,Biological Technicians,5.99,Science & engineering,5.99,5.809,44500,a year,4,Usually a 4-year college degree,FALSE
+19-4031,Chemical Technicians,Chemical Technicians,31.48,Science & engineering,31.48,-0.397,48160,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+19-4042,"Environmental Science and Protection Technicians, Including Health","Environmental Science and Protection Technicians, Including Health",14.44,Science & engineering,14.44,0.366,46170,a year,4,Usually a 4-year college degree,FALSE
+19-4043,"Geological Technicians, Except Hydrologic Technicians","Geological Technicians, Except Hydrologic Technicians",22.9,Science & engineering,22.9,0,NA,not in our pay data,4,Usually a 4-year college degree,FALSE
+19-4051,Nuclear Technicians,Nuclear Technicians,0,Science & engineering,-7.728,10.5,79140,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+19-4061,Social Science Research Assistants,Social Science Research Assistants,43.93,Science & engineering,43.93,0,46640,a year,4,Usually a 4-year college degree,FALSE
+19-4071,Forest and Conservation Technicians,Forest and Conservation Technicians,2.21,Science & engineering,2.21,8.678,37180,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+19-4092,Forensic Science Technicians,Forensic Science Technicians,0,Science & engineering,-5.13,8,58230,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+19-4099,"Life, Physical, and Social Science Technicians, All Other","Life, Physical, and Social Science Technicians, All Other",9.55,Science & engineering,9.55,4.203,49670,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+19-5011,Occupational Health and Safety Specialists,Occupational Health and Safety Specialists,0,Science & engineering,-6.862,9,73020,a year,4,Usually a 4-year college degree,FALSE
+19-5012,Occupational Health and Safety Technicians,Occupational Health and Safety Technicians,0,Science & engineering,-4.264,5.5,50780,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+21-1012,"Educational, Guidance, and Career Counselors and Advisors","Educational, Guidance, and Career Counselors and Advisors",11.82,Teaching & community,11.82,-0.992,56310,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+21-1013,Marriage and Family Therapists,Marriage and Family Therapists,0,Teaching & community,-5.996,13.5,50090,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+21-1015,Rehabilitation Counselors,Rehabilitation Counselors,0,Teaching & community,-5.13,10,35630,a year,4,Usually a 4-year college degree,FALSE
+21-1021,"Child, Family, and School Social Workers","Child, Family, and School Social Workers",0.74,Teaching & community,0.74,1.92,46270,a year,4,Usually a 4-year college degree,FALSE
+21-1022,Healthcare Social Workers,Healthcare Social Workers,9.16,Teaching & community,9.16,-3.233,56200,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+21-1023,Mental Health and Substance Abuse Social Workers,Mental Health and Substance Abuse Social Workers,0,Teaching & community,-4.264,9.5,44840,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+21-1091,Health Education Specialists,Health Education Specialists,13.76,Teaching & community,13.76,-0.368,54220,a year,4,Usually a 4-year college degree,FALSE
+21-1092,Probation Officers and Correctional Treatment Specialists,Probation Officers and Correctional Treatment Specialists,0,Teaching & community,-4.264,8.5,53020,a year,4,Usually a 4-year college degree,FALSE
+21-1093,Social and Human Service Assistants,Social and Human Service Assistants,0,Teaching & community,-6.862,13,33750,a year,4,Usually a 4-year college degree,FALSE
+21-1094,Community Health Workers,Community Health Workers,0,Teaching & community,-4.264,11.5,39540,a year,4,Usually a 4-year college degree,FALSE
+21-2011,Clergy,Clergy,11.16,Teaching & community,11.16,1.478,48990,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+21-2021,"Directors, Religious Activities and Education","Directors, Religious Activities and Education",15.3,Teaching & community,15.3,-0.145,40810,a year,4,Usually a 4-year college degree,FALSE
+23-1011,Lawyer,Lawyers,16.73,"Business, law & office",16.73,-0.975,120910,a year,5,"Usually more school after college, like a master's, medical or law degree",TRUE
+23-1012,Judicial Law Clerks,Judicial Law Clerks,17.04,"Business, law & office",17.04,2.014,53540,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+23-1021,"Administrative Law Judges, Adjudicators, and Hearing Officers","Administrative Law Judges, Adjudicators, and Hearing Officers",30.48,"Business, law & office",30.48,1.793,99850,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+23-1022,"Arbitrators, Mediators, and Conciliators","Arbitrators, Mediators, and Conciliators",24.26,"Business, law & office",24.26,2.269,62270,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+23-1023,"Judges, Magistrate Judges, and Magistrates","Judges, Magistrate Judges, and Magistrates",31.09,"Business, law & office",31.09,3.62,133920,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+23-2011,Paralegals and Legal Assistants,Paralegals and Legal Assistants,29.27,"Business, law & office",29.27,-2.955,50940,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+23-2093,"Title Examiners, Abstractors, and Searchers","Title Examiners, Abstractors, and Searchers",2.16,"Business, law & office",2.16,-5.276,47130,a year,2,Usually a high school diploma,FALSE
+25-1011,"Business Teachers, Postsecondary","Business Teachers, Postsecondary",30.72,Teaching & community,30.72,0.253,83960,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1021,"Computer Science Teachers, Postsecondary","Computer Science Teachers, Postsecondary",24.14,Teaching & community,24.14,-1.514,82220,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1022,"Mathematical Science Teachers, Postsecondary","Mathematical Science Teachers, Postsecondary",43.05,Teaching & community,43.05,-1.777,73230,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1031,"Architecture Teachers, Postsecondary","Architecture Teachers, Postsecondary",0,Teaching & community,-2.532,7.5,86980,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1032,"Engineering Teachers, Postsecondary","Engineering Teachers, Postsecondary",35.89,Teaching & community,35.89,1.709,101720,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1041,"Agricultural Sciences Teachers, Postsecondary","Agricultural Sciences Teachers, Postsecondary",0,Teaching & community,-1.666,5,84640,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1042,"Biological Science Teachers, Postsecondary","Biological Science Teachers, Postsecondary",29.14,Teaching & community,29.14,2.853,82550,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1043,"Forestry and Conservation Science Teachers, Postsecondary","Forestry and Conservation Science Teachers, Postsecondary",2.06,Teaching & community,2.06,-4.281,86900,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1051,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary","Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",3.96,Teaching & community,3.96,6.17,90860,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1052,"Chemistry Teachers, Postsecondary","Chemistry Teachers, Postsecondary",21.85,Teaching & community,21.85,0.493,79550,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1053,"Environmental Science Teachers, Postsecondary","Environmental Science Teachers, Postsecondary",2.32,Teaching & community,2.32,-10.649,79910,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1054,"Physics Teachers, Postsecondary","Physics Teachers, Postsecondary",0,Teaching & community,-5.13,11,90800,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1061,"Anthropology and Archeology Teachers, Postsecondary","Anthropology and Archeology Teachers, Postsecondary",2.36,Teaching & community,2.36,10.672,83940,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary","Area, Ethnic, and Cultural Studies Teachers, Postsecondary",0,Teaching & community,-3.398,10,74440,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1063,"Economics Teachers, Postsecondary","Economics Teachers, Postsecondary",0,Teaching & community,-2.532,6.5,101480,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1064,"Geography Teachers, Postsecondary","Geography Teachers, Postsecondary",0,Teaching & community,-1.666,4,80350,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1065,"Political Science Teachers, Postsecondary","Political Science Teachers, Postsecondary",0,Teaching & community,-5.996,12.5,83370,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1066,"Psychology Teachers, Postsecondary","Psychology Teachers, Postsecondary",32.19,Teaching & community,32.19,1.47,76710,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1067,"Sociology Teachers, Postsecondary","Sociology Teachers, Postsecondary",0,Teaching & community,-0.8,1.5,74140,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1071,"Health Specialties Teachers, Postsecondary","Health Specialties Teachers, Postsecondary",30.45,Teaching & community,30.45,-1.704,97370,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1072,"Nursing Instructors and Teachers, Postsecondary","Nursing Instructors and Teachers, Postsecondary",19.09,Teaching & community,19.09,-0.578,73490,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1081,"Education Teachers, Postsecondary","Education Teachers, Postsecondary",26.21,Teaching & community,26.21,-0.993,64780,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1082,"Library Science Teachers, Postsecondary","Library Science Teachers, Postsecondary",1.8,Teaching & community,1.8,-7.738,71560,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1111,"Criminal Justice and Law Enforcement Teachers, Postsecondary","Criminal Justice and Law Enforcement Teachers, Postsecondary",0,Teaching & community,-3.398,9,61900,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1112,"Law Teachers, Postsecondary","Law Teachers, Postsecondary",0,Teaching & community,-5.13,12,111140,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1113,"Social Work Teachers, Postsecondary","Social Work Teachers, Postsecondary",0,Teaching & community,-5.996,11.5,68300,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1121,"Art, Drama, and Music Teachers, Postsecondary","Art, Drama, and Music Teachers, Postsecondary",21.42,Teaching & community,21.42,-2.444,69960,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1122,"Communications Teachers, Postsecondary","Communications Teachers, Postsecondary",21.11,Teaching & community,21.11,1.992,68910,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1123,"English Language and Literature Teachers, Postsecondary","English Language and Literature Teachers, Postsecondary",36.18,Teaching & community,36.18,0.572,66590,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1124,"Foreign Language and Literature Teachers, Postsecondary","Foreign Language and Literature Teachers, Postsecondary",24.03,Teaching & community,24.03,1.296,67640,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1125,"History Teachers, Postsecondary","History Teachers, Postsecondary",9.94,Teaching & community,9.94,-0.077,74590,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1126,"Philosophy and Religion Teachers, Postsecondary","Philosophy and Religion Teachers, Postsecondary",21.97,Teaching & community,21.97,-0.5,71890,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1192,"Family and Consumer Sciences Teachers, Postsecondary","Family and Consumer Sciences Teachers, Postsecondary",0,Teaching & community,-5.13,13,71380,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1193,"Recreation and Fitness Studies Teachers, Postsecondary","Recreation and Fitness Studies Teachers, Postsecondary",11.38,Teaching & community,11.38,-2.432,62620,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-1194,"Career/Technical Education Teachers, Postsecondary","Career/Technical Education Teachers, Postsecondary",15.63,Teaching & community,15.63,-1.089,53120,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+25-2011,"Preschool Teachers, Except Special Education","Preschool Teachers, Except Special Education",0,Teaching & community,-3.398,7,29780,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+25-2012,"Kindergarten Teachers, Except Special Education","Kindergarten Teachers, Except Special Education",0,Teaching & community,-3.398,8,55470,a year,4,Usually a 4-year college degree,FALSE
+25-2021,Elementary school teacher,"Elementary School Teachers, Except Special Education",10.3,Teaching & community,10.3,-9.059,58230,a year,4,Usually a 4-year college degree,TRUE
+25-2022,"Middle School Teachers, Except Special and Career/Technical Education","Middle School Teachers, Except Special and Career/Technical Education",29.72,Teaching & community,29.72,0,58600,a year,4,Usually a 4-year college degree,FALSE
+25-2023,"Career/Technical Education Teachers, Middle School","Career/Technical Education Teachers, Middle School",0,Teaching & community,-4.264,12.5,59230,a year,4,Usually a 4-year college degree,FALSE
+25-2031,High school teacher,"Secondary School Teachers, Except Special and Career/Technical Education",29.01,Teaching & community,29.01,1.861,60320,a year,4,Usually a 4-year college degree,TRUE
+25-2032,"Career/Technical Education Teachers, Secondary School","Career/Technical Education Teachers, Secondary School",0,Teaching & community,-5.13,14,60250,a year,4,Usually a 4-year college degree,FALSE
+25-2051,"Special Education Teachers, Preschool","Special Education Teachers, Preschool",0.58,Teaching & community,0.58,-0.933,55840,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-2057,"Special Education Teachers, Middle School","Special Education Teachers, Middle School",13.4,Teaching & community,13.4,-1.89,60250,a year,4,Usually a 4-year college degree,FALSE
+25-2058,"Special Education Teachers, Secondary School","Special Education Teachers, Secondary School",9.89,Teaching & community,9.89,6.156,60600,a year,4,Usually a 4-year college degree,FALSE
+25-2059,"Special Education Teachers, All Other","Special Education Teachers, All Other",2.57,Teaching & community,2.57,-0.432,56680,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-3011,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors","Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",6.36,Teaching & community,6.36,-1.461,53630,a year,4,Usually a 4-year college degree,FALSE
+25-3021,Self-Enrichment Teachers,Self-Enrichment Teachers,6.62,Teaching & community,6.62,9.727,38720,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+25-3041,Tutors,Tutors,40.77,Teaching & community,40.77,1.944,30850,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+25-4011,Archivists,Archivists,13.48,Teaching & community,13.48,-2.886,52240,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-4012,Curators,Curators,41.23,Teaching & community,41.23,-1.704,53780,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-4013,Museum Technicians and Conservators,Museum Technicians and Conservators,0,Teaching & community,-2.532,5.5,43020,a year,4,Usually a 4-year college degree,FALSE
+25-4022,Librarians and Media Collections Specialists,Librarians and Media Collections Specialists,20.32,Teaching & community,20.32,-0.845,NA,not in our pay data,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-4031,Library Technicians,Library Technicians,5.4,Teaching & community,5.4,8.344,34040,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+25-9021,Farm and Home Management Educators,Farm and Home Management Educators,0,Teaching & community,-4.264,10.5,49840,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-9031,Instructional Coordinators,Instructional Coordinators,30.43,Teaching & community,30.43,-0.704,64450,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+25-9044,"Teaching Assistants, Postsecondary","Teaching Assistants, Postsecondary",10.02,Teaching & community,10.02,1.78,NA,not in our pay data,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+27-1011,Art Directors,Art Directors,20.98,"Arts, media & sports",20.98,0,92780,a year,4,Usually a 4-year college degree,FALSE
+27-1012,Craft Artists,Craft Artists,5.39,"Arts, media & sports",5.39,2.951,34240,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators","Fine Artists, Including Painters, Sculptors, and Illustrators",35.65,"Arts, media & sports",35.65,-0.276,49380,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+27-1014,Animator,Special Effects Artists and Animators,35.71,"Arts, media & sports",35.71,-1.275,72520,a year,4,Usually a 4-year college degree,TRUE
+27-1021,Commercial and Industrial Designers,Commercial and Industrial Designers,4.37,"Arts, media & sports",4.37,12.576,66590,a year,4,Usually a 4-year college degree,FALSE
+27-1022,Fashion designer,Fashion Designers,5.68,"Arts, media & sports",5.68,-3.458,72720,a year,3,"Usually job training, trade school or a 2-year degree",TRUE
+27-1023,Floral Designers,Floral Designers,0,"Arts, media & sports",-2.532,9.5,27200,a year,2,Usually a high school diploma,FALSE
+27-1024,Graphic designer,Graphic Designers,36.72,"Arts, media & sports",36.72,-0.27,50370,a year,4,Usually a 4-year college degree,TRUE
+27-1025,Interior Designers,Interior Designers,0,"Arts, media & sports",-1.666,6,53370,a year,4,Usually a 4-year college degree,FALSE
+27-1026,Merchandise Displayers and Window Trimmers,Merchandise Displayers and Window Trimmers,0,"Arts, media & sports",-3.398,12,28450,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+27-1027,Set and Exhibit Designers,Set and Exhibit Designers,0,"Arts, media & sports",-2.532,8.5,54270,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+27-2011,Actor,Actors,10.11,"Arts, media & sports",10.11,2.776,17.54,an hour,2,Usually a high school diploma,TRUE
+27-2012,Film director or producer,Producers and Directors,9.2,"Arts, media & sports",9.2,3.266,71680,a year,4,Usually a 4-year college degree,TRUE
+27-2021,Athlete,Athletes and Sports Competitors,0,"Arts, media & sports",-3.398,14,50650,a year,2,Usually a high school diploma,TRUE
+27-2022,Sports coach,Coaches and Scouts,0,"Arts, media & sports",-4.264,13.5,33780,a year,4,Usually a 4-year college degree,TRUE
+27-2023,"Umpires, Referees, and Other Sports Officials","Umpires, Referees, and Other Sports Officials",0,"Arts, media & sports",-0.8,2.5,27020,a year,2,Usually a high school diploma,FALSE
+27-2031,Dancers,Dancers,0,"Arts, media & sports",-3.398,13,16.31,an hour,3,"Usually job training, trade school or a 2-year degree",FALSE
+27-2032,Choreographers,Choreographers,8.01,"Arts, media & sports",8.01,-6.351,47800,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+27-2041,Music Directors and Composers,Music Directors and Composers,3.68,"Arts, media & sports",3.68,4.085,49630,a year,4,Usually a 4-year college degree,FALSE
+27-2042,Musician or singer,Musicians and Singers,0,"Arts, media & sports",-4.264,14.5,28.15,an hour,4,Usually a 4-year college degree,TRUE
+27-3011,Broadcast Announcers and Radio Disc Jockeys,Broadcast Announcers and Radio Disc Jockeys,6.34,"Arts, media & sports",6.34,2.434,33220,a year,4,Usually a 4-year college degree,FALSE
+27-3023,Journalist,"News Analysts, Reporters, and Journalists",20.98,"Arts, media & sports",20.98,1,41260,a year,4,Usually a 4-year college degree,TRUE
+27-3031,Public Relations Specialists,Public Relations Specialists,45.3,"Arts, media & sports",45.3,-1.971,60000,a year,4,Usually a 4-year college degree,FALSE
+27-3041,Editors,Editors,24.6,"Arts, media & sports",24.6,-4.467,59480,a year,4,Usually a 4-year college degree,FALSE
+27-3042,Technical Writers,Technical Writers,47.47,"Arts, media & sports",47.47,0.185,71850,a year,4,Usually a 4-year college degree,FALSE
+27-3043,Writer or author,Writers and Authors,24.62,"Arts, media & sports",24.62,5.245,62170,a year,4,Usually a 4-year college degree,TRUE
+27-3091,Translator or interpreter,Interpreters and Translators,43.04,"Arts, media & sports",43.04,-0.777,49930,a year,4,Usually a 4-year college degree,TRUE
+27-3092,Court Reporters and Simultaneous Captioners,Court Reporters and Simultaneous Captioners,34.31,"Arts, media & sports",34.31,-1.419,NA,not in our pay data,3,"Usually job training, trade school or a 2-year degree",FALSE
+27-4011,Audio and Video Technicians,Audio and Video Technicians,1.73,"Arts, media & sports",1.73,-2.276,43770,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+27-4012,Broadcast Technicians,Broadcast Technicians,1.97,"Arts, media & sports",1.97,-3.247,40080,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+27-4014,Sound Engineering Technicians,Sound Engineering Technicians,0,"Arts, media & sports",-3.398,11,52390,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+27-4021,Photographer,Photographers,19.5,"Arts, media & sports",19.5,-1.49,34000,a year,3,"Usually job training, trade school or a 2-year degree",TRUE
+27-4031,"Camera Operators, Television, Video, and Film","Camera Operators, Television, Video, and Film",16.51,"Arts, media & sports",16.51,0,54570,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+27-4032,Film and Video Editors,Film and Video Editors,22.34,"Arts, media & sports",22.34,-1.429,62650,a year,4,Usually a 4-year college degree,FALSE
+29-1011,Chiropractors,Chiropractors,0,Health,-6.862,8,71410,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1021,Dentist,"Dentists, General",3.09,Health,3.09,6.787,151850,a year,5,"Usually more school after college, like a master's, medical or law degree",TRUE
+29-1022,Oral and Maxillofacial Surgeons,Oral and Maxillofacial Surgeons,0,Health,-4.264,3.5,208000,a year or more,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1023,Orthodontists,Orthodontists,0,Health,-9.46,7.5,208000,a year or more,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1024,Prosthodontists,Prosthodontists,0,Health,-11.192,7.5,176540,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1031,Dietitians and Nutritionists,Dietitians and Nutritionists,13.28,Health,13.28,1.893,60370,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1041,Optometrists,Optometrists,0,Health,-7.728,6.5,111790,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1051,Pharmacist,Pharmacists,8.96,Health,8.96,0.122,126120,a year,5,"Usually more school after college, like a master's, medical or law degree",TRUE
+29-1071,Physician Assistants,Physician Assistants,0,Health,-9.46,6.5,108610,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1081,Podiatrists,Podiatrists,0,Health,-10.326,7,129550,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1122,Occupational Therapists,Occupational Therapists,0.8,Health,0.8,-1.908,84270,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1123,Physical Therapists,Physical Therapists,1.74,Health,1.74,-6.74,87930,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1124,Radiation Therapists,Radiation Therapists,0,Health,-2.532,1.5,82330,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-1125,Recreational Therapists,Recreational Therapists,0,Health,-4.264,2.5,47860,a year,4,Usually a 4-year college degree,FALSE
+29-1126,Respiratory Therapists,Respiratory Therapists,0,Health,-5.13,3,60280,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-1127,Speech-Language Pathologists,Speech-Language Pathologists,0,Health,-5.996,3.5,77510,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1128,Exercise Physiologists,Exercise Physiologists,0,Health,-8.594,9,49270,a year,4,Usually a 4-year college degree,FALSE
+29-1129,"Therapists, All Other","Therapists, All Other",4.02,Health,4.02,-7.163,50980,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1131,Veterinarian,Veterinarians,9.26,Health,9.26,-0.832,93830,a year,5,"Usually more school after college, like a master's, medical or law degree",TRUE
+29-1141,Registered nurse,Registered Nurses,5.95,Health,5.95,4.81,71730,a year,4,Usually a 4-year college degree,TRUE
+29-1151,Nurse Anesthetists,Nurse Anesthetists,0,Health,-5.996,5.5,167950,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1161,Nurse Midwives,Nurse Midwives,5.2,Health,5.2,-7.292,103770,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1171,Nurse Practitioners,Nurse Practitioners,9.44,Health,9.44,-4.193,107030,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1181,Audiologists,Audiologists,0,Health,-3.398,4,75920,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1211,Anesthesiologists,Anesthesiologists,0,Health,-1.666,2,208000,a year or more,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1213,Dermatologists,Dermatologists,0,Health,-7.728,8.5,200890,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1215,Doctor (family medicine),Family Medicine Physicians,0,Health,-10.326,11,201100,a year,5,"Usually more school after college, like a master's, medical or law degree",TRUE
+29-1216,General Internal Medicine Physicians,General Internal Medicine Physicians,8.4,Health,8.4,-1.399,NA,not in our pay data,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1217,Neurologists,Neurologists,0,Health,-8.594,8,200890,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1218,Obstetricians and Gynecologists,Obstetricians and Gynecologists,6.85,Health,6.85,4.305,208000,a year or more,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1221,"Pediatricians, General","Pediatricians, General",0,Health,-12.058,9,170560,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1222,"Physicians, Pathologists","Physicians, Pathologists",15.77,Health,15.77,-3.417,NA,not in our pay data,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1223,Psychiatrists,Psychiatrists,0,Health,-1.666,1,208000,a year or more,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1224,Radiologists,Radiologists,19.9,Health,19.9,1.576,200890,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1229,"Physicians, All Other","Physicians, All Other",2.97,Health,2.97,-3.4,NA,not in our pay data,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1241,"Ophthalmologists, Except Pediatric","Ophthalmologists, Except Pediatric",0,Health,-10.326,9,NA,not in our pay data,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1242,"Orthopedic Surgeons, Except Pediatric","Orthopedic Surgeons, Except Pediatric",0,Health,-5.13,4,NA,not in our pay data,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1243,Pediatric Surgeons,Pediatric Surgeons,0,Health,-5.996,4.5,NA,not in our pay data,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1291,Acupuncturists,Acupuncturists,0,Health,-9.46,11.5,73960,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-1292,Dental Hygienists,Dental Hygienists,0,Health,-9.46,10.5,74820,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-1299,"Healthcare Diagnosing or Treating Practitioners, All Other","Healthcare Diagnosing or Treating Practitioners, All Other",2.22,Health,2.22,-9.654,NA,not in our pay data,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-2031,Cardiovascular Technologists and Technicians,Cardiovascular Technologists and Technicians,0,Health,-5.13,6,56850,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2032,Diagnostic Medical Sonographers,Diagnostic Medical Sonographers,0,Health,-5.996,6.5,72510,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2033,Nuclear Medicine Technologists,Nuclear Medicine Technologists,5.13,Health,5.13,6.362,76820,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2034,Radiologic Technologists and Technicians,Radiologic Technologists and Technicians,0,Health,-3.398,2,59520,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2035,Magnetic Resonance Imaging Technologists,Magnetic Resonance Imaging Technologists,3.9,Health,3.9,2.606,71670,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2042,Emergency Medical Technicians,Emergency Medical Technicians,0,Health,-4.264,4.5,NA,not in our pay data,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2043,Paramedics,Paramedics,0,Health,-11.192,8.5,NA,not in our pay data,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2051,Dietetic Technicians,Dietetic Technicians,24.46,Health,24.46,-0.48,27140,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2052,Pharmacy Technicians,Pharmacy Technicians,7.35,Health,7.35,-1.996,32700,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2053,Psychiatric Technicians,Psychiatric Technicians,0,Health,-0.8,0.5,32870,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2055,Surgical Technologists,Surgical Technologists,0,Health,-7.728,4.5,47300,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2056,Veterinary Technologists and Technicians,Veterinary Technologists and Technicians,0,Health,-8.594,5,34420,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2057,Ophthalmic Medical Technicians,Ophthalmic Medical Technicians,0,Health,-6.862,6,36530,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2061,Licensed Practical and Licensed Vocational Nurses,Licensed Practical and Licensed Vocational Nurses,0,Health,-5.13,5,46240,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2072,Medical Records Specialists,Medical Records Specialists,66.74,Health,66.74,0,NA,not in our pay data,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2081,"Opticians, Dispensing","Opticians, Dispensing",0,Health,-11.192,9.5,37010,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2091,Orthotists and Prosthetists,Orthotists and Prosthetists,0,Health,-10.326,8,69120,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-2092,Hearing Aid Specialists,Hearing Aid Specialists,0,Health,-2.532,2.5,52770,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-2099,"Health Technologists and Technicians, All Other","Health Technologists and Technicians, All Other",4.45,Health,4.45,3.441,42920,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-9021,Health Information Technologists and Medical Registrars,Health Information Technologists and Medical Registrars,30.63,Health,30.63,-2.688,NA,not in our pay data,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-9091,Athletic Trainers,Athletic Trainers,5.31,Health,5.31,-8.285,47510,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-9092,Genetic Counselors,Genetic Counselors,1.23,Health,1.23,4.849,80370,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+29-9093,Surgical Assistants,Surgical Assistants,0,Health,-6.862,4,42920,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+29-9099,"Healthcare Practitioners and Technical Workers, All Other","Healthcare Practitioners and Technical Workers, All Other",0,Health,-6.862,7,54620,a year,5,"Usually more school after college, like a master's, medical or law degree",FALSE
+31-1131,Nursing Assistants,Nursing Assistants,0,Health,-9.46,8.5,28540,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+31-1132,Orderlies,Orderlies,0,Health,-8.594,7,28060,a year,2,Usually a high school diploma,FALSE
+31-1133,Psychiatric Aides,Psychiatric Aides,0,Health,-12.058,8,29180,a year,2,Usually a high school diploma,FALSE
+31-2011,Occupational Therapy Assistants,Occupational Therapy Assistants,0,Health,-3.398,3,60220,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+31-2012,Occupational Therapy Aides,Occupational Therapy Aides,6.61,Health,6.61,-9.347,28160,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+31-2021,Physical Therapist Assistants,Physical Therapist Assistants,0,Health,-8.594,6,58040,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+31-2022,Physical Therapist Aides,Physical Therapist Aides,0,Health,-7.728,5.5,26240,a year,2,Usually a high school diploma,FALSE
+31-9011,Massage Therapists,Massage Therapists,0,Health,-7.728,7.5,41420,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+31-9091,Dental Assistants,Dental Assistants,0,Health,-8.594,10,38660,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+31-9092,Medical Assistants,Medical Assistants,4.76,Health,4.76,-3.066,33610,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+31-9093,Medical Equipment Preparers,Medical Equipment Preparers,0,Health,-10.326,10,36240,a year,2,Usually a high school diploma,FALSE
+31-9094,Medical Transcriptionists,Medical Transcriptionists,63.65,Health,63.65,0.51,34770,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+31-9095,Pharmacy Aides,Pharmacy Aides,2.2,Health,2.2,-8.655,26450,a year,2,Usually a high school diploma,FALSE
+31-9096,Veterinary Assistants and Laboratory Animal Caretakers,Veterinary Assistants and Laboratory Animal Caretakers,1.79,Health,1.79,6.747,27540,a year,2,Usually a high school diploma,FALSE
+31-9097,Phlebotomists,Phlebotomists,0,Health,-6.862,5,34480,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+31-9099,"Healthcare Support Workers, All Other","Healthcare Support Workers, All Other",0,Health,-9.46,9.5,37830,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+33-1011,First-Line Supervisors of Correctional Officers,First-Line Supervisors of Correctional Officers,3.15,"Building, fixing & service",3.15,0.383,63340,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+33-1012,First-Line Supervisors of Police and Detectives,First-Line Supervisors of Police and Detectives,0,"Building, fixing & service",-2.532,-0.5,89030,a year,2,Usually a high school diploma,FALSE
+33-1021,First-Line Supervisors of Firefighting and Prevention Workers,First-Line Supervisors of Firefighting and Prevention Workers,0,"Building, fixing & service",-7.728,-1.5,76330,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+33-2011,Firefighter,Firefighters,0,"Building, fixing & service",-12.924,-2.5,49620,a year,3,"Usually job training, trade school or a 2-year degree",TRUE
+33-2021,Fire Inspectors and Investigators,Fire Inspectors and Investigators,0,"Building, fixing & service",-14.656,-2.5,62510,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+33-2022,Forest Fire Inspectors and Prevention Specialists,Forest Fire Inspectors and Prevention Specialists,0,"Building, fixing & service",-10.326,-3,39600,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+33-3011,Bailiffs,Bailiffs,0,"Building, fixing & service",-5.13,2,45760,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+33-3012,Correctional Officers and Jailers,Correctional Officers and Jailers,0,"Building, fixing & service",-8.594,1,44330,a year,2,Usually a high school diploma,FALSE
+33-3021,Detectives and Criminal Investigators,Detectives and Criminal Investigators,3.74,"Building, fixing & service",3.74,5.195,81920,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+33-3031,Fish and Game Wardens,Fish and Game Wardens,0,"Building, fixing & service",-11.192,-2.5,57710,a year,4,Usually a 4-year college degree,FALSE
+33-3041,Parking Enforcement Workers,Parking Enforcement Workers,0,"Building, fixing & service",-8.594,-11,39840,a year,2,Usually a high school diploma,FALSE
+33-3051,Police officer,Police and Sheriff's Patrol Officers,12.34,"Building, fixing & service",12.34,-1.846,61380,a year,3,"Usually job training, trade school or a 2-year degree",TRUE
+33-3052,Transit and Railroad Police,Transit and Railroad Police,0,"Building, fixing & service",-0.8,-5.5,74030,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+33-9011,Animal Control Workers,Animal Control Workers,0,"Building, fixing & service",-8.594,4,36330,a year,2,Usually a high school diploma,FALSE
+33-9021,Private Detectives and Investigators,Private Detectives and Investigators,0,"Building, fixing & service",-6.862,-11,50090,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+33-9031,Gambling Surveillance Officers and Gambling Investigators,Gambling Surveillance Officers and Gambling Investigators,0,"Building, fixing & service",-8.594,-3,32680,a year,2,Usually a high school diploma,FALSE
+33-9032,Security Guards,Security Guards,0,"Building, fixing & service",-3.398,-8,28490,a year,2,Usually a high school diploma,FALSE
+33-9091,Crossing Guards and Flaggers,Crossing Guards and Flaggers,0,"Building, fixing & service",-10.326,1,28960,a year,2,Usually a high school diploma,FALSE
+33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers","Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",0,"Building, fixing & service",-2.532,-1.5,22410,a year,2,Usually a high school diploma,FALSE
+33-9093,Transportation Security Screeners,Transportation Security Screeners,0,"Building, fixing & service",-1.666,-13,41490,a year,2,Usually a high school diploma,FALSE
+33-9099,"Protective Service Workers, All Other","Protective Service Workers, All Other",5.71,"Building, fixing & service",5.71,1.657,30720,a year,2,Usually a high school diploma,FALSE
+35-1011,Chef,Chefs and Head Cooks,0,"Building, fixing & service",-5.996,1.5,48460,a year,3,"Usually job training, trade school or a 2-year degree",TRUE
+35-1012,First-Line Supervisors of Food Preparation and Serving Workers,First-Line Supervisors of Food Preparation and Serving Workers,5.64,"Building, fixing & service",5.64,-2.213,32450,a year,2,Usually a high school diploma,FALSE
+35-2011,"Cooks, Fast Food","Cooks, Fast Food",0,"Building, fixing & service",-9.46,1.5,22330,a year,1,Little or no training needed,FALSE
+35-2012,"Cooks, Institution and Cafeteria","Cooks, Institution and Cafeteria",0,"Building, fixing & service",-6.862,1,26860,a year,2,Usually a high school diploma,FALSE
+35-2013,"Cooks, Private Household","Cooks, Private Household",0,"Building, fixing & service",-13.79,2,37590,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+35-2014,"Cooks, Restaurant","Cooks, Restaurant",1.16,"Building, fixing & service",1.16,-3.845,26530,a year,2,Usually a high school diploma,FALSE
+35-2015,"Cooks, Short Order","Cooks, Short Order",0,"Building, fixing & service",-11.192,1.5,23800,a year,2,Usually a high school diploma,FALSE
+35-2021,Food Preparation Workers,Food Preparation Workers,0,"Building, fixing & service",-9.46,-2.5,23730,a year,2,Usually a high school diploma,FALSE
+35-3011,Bartenders,Bartenders,0,"Building, fixing & service",-13.79,5,22550,a year,2,Usually a high school diploma,FALSE
+35-3023,Fast Food and Counter Workers,Fast Food and Counter Workers,0,"Building, fixing & service",-6.862,-1,NA,not in our pay data,1,Little or no training needed,FALSE
+35-3031,Waiters and Waitresses,Waiters and Waitresses,0,"Building, fixing & service",-0.8,-7.5,21780,a year,2,Usually a high school diploma,FALSE
+35-3041,"Food Servers, Nonrestaurant","Food Servers, Nonrestaurant",0,"Building, fixing & service",-12.924,-3.5,23290,a year,2,Usually a high school diploma,FALSE
+35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,Dining Room and Cafeteria Attendants and Bartender Helpers,0,"Building, fixing & service",-9.46,0.5,22270,a year,1,Little or no training needed,FALSE
+35-9021,Dishwashers,Dishwashers,0,"Building, fixing & service",-11.192,0.5,22730,a year,1,Little or no training needed,FALSE
+35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop","Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",7.34,"Building, fixing & service",7.34,1.4,22160,a year,1,Little or no training needed,FALSE
+37-1011,First-Line Supervisors of Housekeeping and Janitorial Workers,First-Line Supervisors of Housekeeping and Janitorial Workers,4.36,"Building, fixing & service",4.36,-12.488,39940,a year,2,Usually a high school diploma,FALSE
+37-1012,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers","First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",10.83,"Building, fixing & service",10.83,-0.533,48220,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners","Janitors and Cleaners, Except Maids and Housekeeping Cleaners",0,"Building, fixing & service",-8.594,-5,26110,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+37-2012,Maids and Housekeeping Cleaners,Maids and Housekeeping Cleaners,0,"Building, fixing & service",-12.058,-9,23770,a year,1,Little or no training needed,FALSE
+37-2021,Pest Control Workers,Pest Control Workers,4.6,"Building, fixing & service",4.6,1.159,35610,a year,2,Usually a high school diploma,FALSE
+37-3011,Landscaping and Groundskeeping Workers,Landscaping and Groundskeeping Workers,0,"Building, fixing & service",-5.996,-3.5,29000,a year,1,Little or no training needed,FALSE
+37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation","Pesticide Handlers, Sprayers, and Applicators, Vegetation",0,"Building, fixing & service",-7.728,-10.5,35320,a year,2,Usually a high school diploma,FALSE
+37-3013,Tree Trimmers and Pruners,Tree Trimmers and Pruners,0,"Building, fixing & service",-0.8,-6.5,38190,a year,2,Usually a high school diploma,FALSE
+39-1013,First-Line Supervisors of Gambling Services Workers,First-Line Supervisors of Gambling Services Workers,0,"Building, fixing & service",-5.13,-1,NA,not in our pay data,2,Usually a high school diploma,FALSE
+39-1014,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services","First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",4.43,"Building, fixing & service",4.43,-13.486,NA,not in our pay data,2,Usually a high school diploma,FALSE
+39-1022,First-Line Supervisors of Personal Service Workers,First-Line Supervisors of Personal Service Workers,4.07,"Building, fixing & service",4.07,11.622,38400,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+39-2011,Animal Trainers,Animal Trainers,0,"Building, fixing & service",-7.728,3.5,29290,a year,2,Usually a high school diploma,FALSE
+39-2021,Animal Caretakers,Animal Caretakers,0,"Building, fixing & service",-9.46,4.5,23760,a year,2,Usually a high school diploma,FALSE
+39-3011,Gambling Dealers,Gambling Dealers,0,"Building, fixing & service",-12.924,-4.5,20120,a year,2,Usually a high school diploma,FALSE
+39-3012,Gambling and Sports Book Writers and Runners,Gambling and Sports Book Writers and Runners,0,"Building, fixing & service",-4.264,-1.5,24430,a year,2,Usually a high school diploma,FALSE
+39-3021,Motion Picture Projectionists,Motion Picture Projectionists,0,"Building, fixing & service",-2.532,-2.5,22760,a year,2,Usually a high school diploma,FALSE
+39-3031,"Ushers, Lobby Attendants, and Ticket Takers","Ushers, Lobby Attendants, and Ticket Takers",0,"Building, fixing & service",-1.666,-15,22260,a year,2,Usually a high school diploma,FALSE
+39-3091,Amusement and Recreation Attendants,Amusement and Recreation Attendants,6.19,"Building, fixing & service",6.19,6.789,22260,a year,1,Little or no training needed,FALSE
+39-3092,Costume Attendants,Costume Attendants,0,"Building, fixing & service",-12.924,1.5,41190,a year,2,Usually a high school diploma,FALSE
+39-3093,"Locker Room, Coatroom, and Dressing Room Attendants","Locker Room, Coatroom, and Dressing Room Attendants",0,"Building, fixing & service",-12.058,-8,24030,a year,2,Usually a high school diploma,FALSE
+39-4011,Embalmers,Embalmers,0,"Building, fixing & service",-11.192,-0.5,44250,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+39-4021,Funeral Attendants,Funeral Attendants,0,"Building, fixing & service",-11.192,-3.5,26400,a year,2,Usually a high school diploma,FALSE
+39-4031,"Morticians, Undertakers, and Funeral Arrangers","Morticians, Undertakers, and Funeral Arrangers",0,"Building, fixing & service",-5.13,-5,52650,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+39-5011,Barbers,Barbers,0,"Building, fixing & service",-9.46,3.5,27960,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+39-5012,"Hairdressers, Hairstylists, and Cosmetologists","Hairdressers, Hairstylists, and Cosmetologists",3.04,"Building, fixing & service",3.04,-5.751,24730,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+39-5091,"Makeup Artists, Theatrical and Performance","Makeup Artists, Theatrical and Performance",0,"Building, fixing & service",-10.326,-8,64250,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+39-5092,Manicurists and Pedicurists,Manicurists and Pedicurists,0,"Building, fixing & service",-5.13,-4,24330,a year,2,Usually a high school diploma,FALSE
+39-5093,Shampooers,Shampooers,0,"Building, fixing & service",-5.13,-14,21640,a year,2,Usually a high school diploma,FALSE
+39-5094,Skincare Specialists,Skincare Specialists,0,"Building, fixing & service",-3.398,-11,31290,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+39-6011,Baggage Porters and Bellhops,Baggage Porters and Bellhops,7.3,"Building, fixing & service",7.3,-0.998,24210,a year,2,Usually a high school diploma,FALSE
+39-6012,Concierges,Concierges,18.75,"Building, fixing & service",18.75,2.995,30400,a year,2,Usually a high school diploma,FALSE
+39-9011,Childcare Workers,Childcare Workers,1.22,"Building, fixing & service",1.22,0,23240,a year,2,Usually a high school diploma,FALSE
+39-9031,Exercise Trainers and Group Fitness Instructors,Exercise Trainers and Group Fitness Instructors,0,"Building, fixing & service",-12.058,-1,39820,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+39-9032,Recreation Workers,Recreation Workers,0,"Building, fixing & service",-1.666,-3,25060,a year,4,Usually a 4-year college degree,FALSE
+39-9041,Residential Advisors,Residential Advisors,6.7,"Building, fixing & service",6.7,-3.718,27860,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+41-1011,First-Line Supervisors of Retail Sales Workers,First-Line Supervisors of Retail Sales Workers,26.27,"Business, law & office",26.27,1.99,39630,a year,2,Usually a high school diploma,FALSE
+41-1012,First-Line Supervisors of Non-Retail Sales Workers,First-Line Supervisors of Non-Retail Sales Workers,22.95,"Business, law & office",22.95,0.999,73390,a year,4,Usually a 4-year college degree,FALSE
+41-2011,Cashiers,Cashiers,8.46,"Business, law & office",8.46,1.526,22430,a year,2,Usually a high school diploma,FALSE
+41-2012,Gambling Change Persons and Booth Cashiers,Gambling Change Persons and Booth Cashiers,0,"Business, law & office",-0.8,7.5,24880,a year,2,Usually a high school diploma,FALSE
+41-2021,Counter and Rental Clerks,Counter and Rental Clerks,20.48,"Business, law & office",20.48,3.489,27290,a year,2,Usually a high school diploma,FALSE
+41-2022,Parts Salespersons,Parts Salespersons,0,"Business, law & office",-1.666,9,30430,a year,2,Usually a high school diploma,FALSE
+41-2031,Retail Salespersons,Retail Salespersons,32.22,"Business, law & office",32.22,-2.243,24200,a year,2,Usually a high school diploma,FALSE
+41-3011,Advertising Sales Agents,Advertising Sales Agents,14.82,"Business, law & office",14.82,-1.963,51740,a year,4,Usually a 4-year college degree,FALSE
+41-3021,Insurance Sales Agents,Insurance Sales Agents,31.88,"Business, law & office",31.88,0.519,50600,a year,4,Usually a 4-year college degree,FALSE
+41-3031,"Securities, Commodities, and Financial Services Sales Agents","Securities, Commodities, and Financial Services Sales Agents",44.13,"Business, law & office",44.13,0.98,64120,a year,4,Usually a 4-year college degree,FALSE
+41-3041,Travel Agents,Travel Agents,40.54,"Business, law & office",40.54,-0.98,38700,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products","Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",27.06,"Business, law & office",27.06,0.243,79680,a year,4,Usually a 4-year college degree,FALSE
+41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products","Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",62.79,"Business, law & office",62.79,0,58510,a year,4,Usually a 4-year college degree,FALSE
+41-9011,Demonstrators and Product Promoters,Demonstrators and Product Promoters,7.88,"Business, law & office",7.88,5.975,28960,a year,2,Usually a high school diploma,FALSE
+41-9012,Models,Models,0,"Business, law & office",-2.532,14.5,23770,a year,2,Usually a high school diploma,FALSE
+41-9021,Real Estate Brokers,Real Estate Brokers,26.09,"Business, law & office",26.09,0,58210,a year,4,Usually a 4-year college degree,FALSE
+41-9022,Real Estate Sales Agents,Real Estate Sales Agents,28.28,"Business, law & office",28.28,0,48690,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+41-9031,Sales Engineers,Sales Engineers,32.24,"Business, law & office",32.24,2.469,101420,a year,4,Usually a 4-year college degree,FALSE
+41-9041,Telemarketers,Telemarketers,28.52,"Business, law & office",28.52,-2.293,25250,a year,2,Usually a high school diploma,FALSE
+41-9091,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers","Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",17.58,"Business, law & office",17.58,-3.829,26430,a year,1,Little or no training needed,FALSE
+43-1011,First-Line Supervisors of Office and Administrative Support Workers,First-Line Supervisors of Office and Administrative Support Workers,18.56,"Business, law & office",18.56,2.013,55810,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-2011,"Switchboard Operators, Including Answering Service","Switchboard Operators, Including Answering Service",38.63,"Business, law & office",38.63,1.782,29420,a year,2,Usually a high school diploma,FALSE
+43-2021,Telephone Operators,Telephone Operators,0,"Business, law & office",-1.666,7,37240,a year,2,Usually a high school diploma,FALSE
+43-3011,Bill and Account Collectors,Bill and Account Collectors,29.89,"Business, law & office",29.89,0.985,36020,a year,2,Usually a high school diploma,FALSE
+43-3021,Billing and Posting Clerks,Billing and Posting Clerks,19.24,"Business, law & office",19.24,0.824,37800,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-3031,"Bookkeeping, Accounting, and Auditing Clerks","Bookkeeping, Accounting, and Auditing Clerks",31.04,"Business, law & office",31.04,2.621,40240,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-3041,Gambling Cage Workers,Gambling Cage Workers,6.53,"Business, law & office",6.53,7.73,27490,a year,2,Usually a high school diploma,FALSE
+43-3051,Payroll and Timekeeping Clerks,Payroll and Timekeeping Clerks,4.87,"Business, law & office",4.87,-5.328,45050,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-3061,Procurement Clerks,Procurement Clerks,24.36,"Business, law & office",24.36,-3.497,42670,a year,2,Usually a high school diploma,FALSE
+43-3071,Tellers,Tellers,2.31,"Business, law & office",2.31,9.673,29450,a year,2,Usually a high school diploma,FALSE
+43-4011,Brokerage Clerks,Brokerage Clerks,17.44,"Business, law & office",17.44,0.368,51400,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-4021,Correspondence Clerks,Correspondence Clerks,27.86,"Business, law & office",27.86,-1.542,37290,a year,2,Usually a high school diploma,FALSE
+43-4031,"Court, Municipal, and License Clerks","Court, Municipal, and License Clerks",10.2,"Business, law & office",10.2,-8.064,38450,a year,2,Usually a high school diploma,FALSE
+43-4041,"Credit Authorizers, Checkers, and Clerks","Credit Authorizers, Checkers, and Clerks",12.96,"Business, law & office",12.96,-0.992,38750,a year,2,Usually a high school diploma,FALSE
+43-4051,Customer Service Representatives,Customer Service Representatives,70.11,"Business, law & office",70.11,0,33750,a year,2,Usually a high school diploma,FALSE
+43-4061,"Eligibility Interviewers, Government Programs","Eligibility Interviewers, Government Programs",5.97,"Business, law & office",5.97,-5.429,46020,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-4071,File Clerks,File Clerks,15.68,"Business, law & office",15.68,1.808,31700,a year,2,Usually a high school diploma,FALSE
+43-4081,"Hotel, Motel, and Resort Desk Clerks","Hotel, Motel, and Resort Desk Clerks",17.25,"Business, law & office",17.25,-2.885,23700,a year,2,Usually a high school diploma,FALSE
+43-4111,"Interviewers, Except Eligibility and Loan","Interviewers, Except Eligibility and Loan",38.51,"Business, law & office",38.51,-1.694,34060,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-4121,"Library Assistants, Clerical","Library Assistants, Clerical",9.78,"Business, law & office",9.78,-1.686,26500,a year,2,Usually a high school diploma,FALSE
+43-4131,Loan Interviewers and Clerks,Loan Interviewers and Clerks,20.22,"Business, law & office",20.22,2.523,39890,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-4141,New Accounts Clerks,New Accounts Clerks,0,"Business, law & office",-0.8,4.5,35800,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-4151,Order Clerks,Order Clerks,7.48,"Business, law & office",7.48,-2.988,33460,a year,2,Usually a high school diploma,FALSE
+43-4161,"Human Resources Assistants, Except Payroll and Timekeeping","Human Resources Assistants, Except Payroll and Timekeeping",40.46,"Business, law & office",40.46,0.993,40390,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-4171,Receptionists and Information Clerks,Receptionists and Information Clerks,43.38,"Business, law & office",43.38,-2.721,29140,a year,2,Usually a high school diploma,FALSE
+43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,Reservation and Transportation Ticket Agents and Travel Clerks,24.67,"Business, law & office",24.67,-5.465,37220,a year,2,Usually a high school diploma,FALSE
+43-5011,Cargo and Freight Agents,Cargo and Freight Agents,1.65,"Business, law & office",1.65,5.757,43210,a year,2,Usually a high school diploma,FALSE
+43-5021,Couriers and Messengers,Couriers and Messengers,4.12,"Business, law & office",4.12,-8.158,28720,a year,2,Usually a high school diploma,FALSE
+43-5031,Public Safety Telecommunicators,Public Safety Telecommunicators,4.65,"Business, law & office",4.65,-2.072,40660,a year,2,Usually a high school diploma,FALSE
+43-5032,"Dispatchers, Except Police, Fire, and Ambulance","Dispatchers, Except Police, Fire, and Ambulance",22.58,"Business, law & office",22.58,2.307,39470,a year,2,Usually a high school diploma,FALSE
+43-5041,"Meter Readers, Utilities","Meter Readers, Utilities",0,"Business, law & office",-1.666,10,40360,a year,2,Usually a high school diploma,FALSE
+43-5051,Postal Service Clerks,Postal Service Clerks,0,"Business, law & office",-2.532,13.5,55280,a year,2,Usually a high school diploma,FALSE
+43-5052,Postal Service Mail Carriers,Postal Service Mail Carriers,0,"Business, law & office",-2.532,12.5,55210,a year,2,Usually a high school diploma,FALSE
+43-5053,"Postal Service Mail Sorters, Processors, and Processing Machine Operators","Postal Service Mail Sorters, Processors, and Processing Machine Operators",0,"Business, law & office",-1.666,8,58770,a year,2,Usually a high school diploma,FALSE
+43-5061,"Production, Planning, and Expediting Clerks","Production, Planning, and Expediting Clerks",9.34,"Business, law & office",9.34,1.047,47580,a year,2,Usually a high school diploma,FALSE
+43-5071,"Shipping, Receiving, and Inventory Clerks","Shipping, Receiving, and Inventory Clerks",0,"Business, law & office",-0.8,3.5,33030,a year,2,Usually a high school diploma,FALSE
+43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping","Weighers, Measurers, Checkers, and Samplers, Recordkeeping",0,"Business, law & office",-2.532,10.5,32310,a year,2,Usually a high school diploma,FALSE
+43-6011,Executive Secretaries and Executive Administrative Assistants,Executive Secretaries and Executive Administrative Assistants,23.36,"Business, law & office",23.36,-0.888,59340,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-6012,Legal Secretaries and Administrative Assistants,Legal Secretaries and Administrative Assistants,0,"Business, law & office",-1.666,12,46360,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-6013,Medical Secretaries and Administrative Assistants,Medical Secretaries and Administrative Assistants,36.23,"Business, law & office",36.23,-2.129,35760,a year,2,Usually a high school diploma,FALSE
+43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",45.28,"Business, law & office",45.28,-0.971,36630,a year,2,Usually a high school diploma,FALSE
+43-9021,Data Entry Keyers,Data Entry Keyers,67.07,"Business, law & office",67.07,0.944,32170,a year,2,Usually a high school diploma,FALSE
+43-9022,Word Processors and Typists,Word Processors and Typists,23.85,"Business, law & office",23.85,0.312,39750,a year,2,Usually a high school diploma,FALSE
+43-9031,Desktop Publishers,Desktop Publishers,46.4,"Business, law & office",46.4,0.937,42910,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+43-9041,Insurance Claims and Policy Processing Clerks,Insurance Claims and Policy Processing Clerks,14.67,"Business, law & office",14.67,1.339,39660,a year,2,Usually a high school diploma,FALSE
+43-9051,"Mail Clerks and Mail Machine Operators, Except Postal Service","Mail Clerks and Mail Machine Operators, Except Postal Service",0,"Business, law & office",-1.666,11,30430,a year,2,Usually a high school diploma,FALSE
+43-9061,"Office Clerks, General","Office Clerks, General",45.04,"Business, law & office",45.04,0,32730,a year,2,Usually a high school diploma,FALSE
+43-9071,"Office Machine Operators, Except Computer","Office Machine Operators, Except Computer",2.39,"Business, law & office",2.39,-11.647,32790,a year,2,Usually a high school diploma,FALSE
+43-9081,Proofreaders and Copy Markers,Proofreaders and Copy Markers,17.81,"Business, law & office",17.81,-0.561,39140,a year,4,Usually a 4-year college degree,FALSE
+43-9111,Statistical Assistants,Statistical Assistants,50.99,"Business, law & office",50.99,0,48330,a year,4,Usually a 4-year college degree,FALSE
+45-1011,"First-Line Supervisors of Farming, Fishing, and Forestry Workers","First-Line Supervisors of Farming, Fishing, and Forestry Workers",0,"Building, fixing & service",-10.326,-2,46960,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+45-2011,Agricultural Inspectors,Agricultural Inspectors,0,"Building, fixing & service",-11.192,6.5,44140,a year,2,Usually a high school diploma,FALSE
+45-2021,Animal Breeders,Animal Breeders,0,"Building, fixing & service",-10.326,5,37060,a year,2,Usually a high school diploma,FALSE
+45-2041,"Graders and Sorters, Agricultural Products","Graders and Sorters, Agricultural Products",0,"Building, fixing & service",-10.326,-4,24430,a year,1,Little or no training needed,FALSE
+45-2091,Agricultural Equipment Operators,Agricultural Equipment Operators,0,"Building, fixing & service",-10.326,6,31190,a year,1,Little or no training needed,FALSE
+45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse","Farmworkers and Laborers, Crop, Nursery, and Greenhouse",2.03,"Building, fixing & service",2.03,4.202,24320,a year,1,Little or no training needed,FALSE
+45-2093,"Farmworkers, Farm, Ranch, and Aquacultural Animals","Farmworkers, Farm, Ranch, and Aquacultural Animals",0,"Building, fixing & service",-13.79,-2,26560,a year,2,Usually a high school diploma,FALSE
+45-4011,Forest and Conservation Workers,Forest and Conservation Workers,0,"Building, fixing & service",-6.862,-2,27460,a year,2,Usually a high school diploma,FALSE
+45-4021,Fallers,Fallers,0,"Building, fixing & service",-4.264,-0.5,44080,a year,1,Little or no training needed,FALSE
+45-4022,Logging Equipment Operators,Logging Equipment Operators,0,"Building, fixing & service",-8.594,-6,40510,a year,1,Little or no training needed,FALSE
+45-4023,Log Graders and Scalers,Log Graders and Scalers,0,"Building, fixing & service",-9.46,-6.5,38220,a year,2,Usually a high school diploma,FALSE
+47-1011,First-Line Supervisors of Construction Trades and Extraction Workers,First-Line Supervisors of Construction Trades and Extraction Workers,2.96,"Building, fixing & service",2.96,2.265,65230,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+47-2011,Boilermakers,Boilermakers,0,"Building, fixing & service",-8.594,3,62150,a year,2,Usually a high school diploma,FALSE
+47-2021,Brickmasons and Blockmasons,Brickmasons and Blockmasons,0,"Building, fixing & service",-12.924,4.5,50950,a year,2,Usually a high school diploma,FALSE
+47-2022,Stonemasons,Stonemasons,0,"Building, fixing & service",-2.532,-9.5,41220,a year,2,Usually a high school diploma,FALSE
+47-2031,Carpenters,Carpenters,0,"Building, fixing & service",-13.79,4,46590,a year,2,Usually a high school diploma,FALSE
+47-2041,Carpet Installers,Carpet Installers,0,"Building, fixing & service",-12.924,3.5,39340,a year,2,Usually a high school diploma,FALSE
+47-2042,"Floor Layers, Except Carpet, Wood, and Hard Tiles","Floor Layers, Except Carpet, Wood, and Hard Tiles",0,"Building, fixing & service",-8.594,-2,42760,a year,2,Usually a high school diploma,FALSE
+47-2043,Floor Sanders and Finishers,Floor Sanders and Finishers,0,"Building, fixing & service",-14.656,-3.5,37510,a year,1,Little or no training needed,FALSE
+47-2044,Tile and Stone Setters,Tile and Stone Setters,0,"Building, fixing & service",-2.532,-13.5,41840,a year,2,Usually a high school diploma,FALSE
+47-2051,Cement Masons and Concrete Finishers,Cement Masons and Concrete Finishers,0,"Building, fixing & service",-9.46,2.5,43000,a year,1,Little or no training needed,FALSE
+47-2053,Terrazzo Workers and Finishers,Terrazzo Workers and Finishers,0,"Building, fixing & service",-1.666,-8,42500,a year,2,Usually a high school diploma,FALSE
+47-2061,Construction Laborers,Construction Laborers,2.81,"Building, fixing & service",2.81,4.827,35800,a year,2,Usually a high school diploma,FALSE
+47-2071,"Paving, Surfacing, and Tamping Equipment Operators","Paving, Surfacing, and Tamping Equipment Operators",0,"Building, fixing & service",-6.862,-9,39780,a year,2,Usually a high school diploma,FALSE
+47-2072,Pile Driver Operators,Pile Driver Operators,0,"Building, fixing & service",-5.13,-7,58680,a year,2,Usually a high school diploma,FALSE
+47-2073,Operating Engineers and Other Construction Equipment Operators,Operating Engineers and Other Construction Equipment Operators,0,"Building, fixing & service",-7.728,-8.5,47810,a year,2,Usually a high school diploma,FALSE
+47-2081,Drywall and Ceiling Tile Installers,Drywall and Ceiling Tile Installers,0,"Building, fixing & service",-1.666,0,43730,a year,2,Usually a high school diploma,FALSE
+47-2082,Tapers,Tapers,0,"Building, fixing & service",-1.666,-7,55080,a year,2,Usually a high school diploma,FALSE
+47-2111,Electrician,Electricians,0,"Building, fixing & service",-13.79,0,55190,a year,3,"Usually job training, trade school or a 2-year degree",TRUE
+47-2121,Glaziers,Glaziers,0,"Building, fixing & service",-9.46,-3.5,43550,a year,2,Usually a high school diploma,FALSE
+47-2131,"Insulation Workers, Floor, Ceiling, and Wall","Insulation Workers, Floor, Ceiling, and Wall",0,"Building, fixing & service",-9.46,-5.5,38480,a year,2,Usually a high school diploma,FALSE
+47-2132,"Insulation Workers, Mechanical","Insulation Workers, Mechanical",4.39,"Building, fixing & service",4.39,-1.107,47740,a year,2,Usually a high school diploma,FALSE
+47-2141,"Painters, Construction and Maintenance","Painters, Construction and Maintenance",0,"Building, fixing & service",-3.398,-4,38940,a year,2,Usually a high school diploma,FALSE
+47-2142,Paperhangers,Paperhangers,0,"Building, fixing & service",-7.728,-9.5,38090,a year,2,Usually a high school diploma,FALSE
+47-2151,Pipelayers,Pipelayers,0,"Building, fixing & service",-2.532,-3.5,38560,a year,1,Little or no training needed,FALSE
+47-2152,"Plumbers, Pipefitters, and Steamfitters","Plumbers, Pipefitters, and Steamfitters",1.16,"Building, fixing & service",1.16,-4.845,53910,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+47-2161,Plasterers and Stucco Masons,Plasterers and Stucco Masons,0,"Building, fixing & service",-5.996,-8.5,43540,a year,1,Little or no training needed,FALSE
+47-2171,Reinforcing Iron and Rebar Workers,Reinforcing Iron and Rebar Workers,0,"Building, fixing & service",-5.13,-10,48320,a year,2,Usually a high school diploma,FALSE
+47-2181,Roofers,Roofers,1.57,"Building, fixing & service",1.57,-1.074,39970,a year,2,Usually a high school diploma,FALSE
+47-2211,Sheet Metal Workers,Sheet Metal Workers,0,"Building, fixing & service",-4.264,-12.5,48460,a year,2,Usually a high school diploma,FALSE
+47-2221,Structural Iron and Steel Workers,Structural Iron and Steel Workers,4.91,"Building, fixing & service",4.91,5.387,53970,a year,2,Usually a high school diploma,FALSE
+47-2231,Solar Photovoltaic Installers,Solar Photovoltaic Installers,0,"Building, fixing & service",-4.264,-14.5,42680,a year,2,Usually a high school diploma,FALSE
+47-3011,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters","Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",0,"Building, fixing & service",-13.79,-6,33380,a year,2,Usually a high school diploma,FALSE
+47-3012,Helpers--Carpenters,Helpers--Carpenters,0,"Building, fixing & service",-6.862,-3,30880,a year,2,Usually a high school diploma,FALSE
+47-3013,Helpers--Electricians,Helpers--Electricians,0,"Building, fixing & service",-7.728,-3.5,31410,a year,2,Usually a high school diploma,FALSE
+47-3014,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons","Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",0,"Building, fixing & service",-10.326,-5,29960,a year,1,Little or no training needed,FALSE
+47-3015,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters","Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",0,"Building, fixing & service",-11.192,-5.5,30980,a year,2,Usually a high school diploma,FALSE
+47-3016,Helpers--Roofers,Helpers--Roofers,0,"Building, fixing & service",-12.058,-6,30390,a year,2,Usually a high school diploma,FALSE
+47-4011,Construction and Building Inspectors,Construction and Building Inspectors,4.81,"Building, fixing & service",4.81,2.137,59700,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+47-4021,Elevator and Escalator Installers and Repairers,Elevator and Escalator Installers and Repairers,0,"Building, fixing & service",-12.924,-0.5,79780,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+47-4031,Fence Erectors,Fence Erectors,0,"Building, fixing & service",-9.46,-1.5,34800,a year,2,Usually a high school diploma,FALSE
+47-4041,Hazardous Materials Removal Workers,Hazardous Materials Removal Workers,0,"Building, fixing & service",-12.058,-5,42030,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+47-4051,Highway Maintenance Workers,Highway Maintenance Workers,0,"Building, fixing & service",-12.924,-6.5,39690,a year,2,Usually a high school diploma,FALSE
+47-4061,Rail-Track Laying and Maintenance Equipment Operators,Rail-Track Laying and Maintenance Equipment Operators,0,"Building, fixing & service",-4.264,-7.5,56930,a year,2,Usually a high school diploma,FALSE
+47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,Septic Tank Servicers and Sewer Pipe Cleaners,0,"Building, fixing & service",-5.13,-13,38970,a year,1,Little or no training needed,FALSE
+47-5011,"Derrick Operators, Oil and Gas","Derrick Operators, Oil and Gas",0,"Building, fixing & service",-7.728,0.5,46120,a year,1,Little or no training needed,FALSE
+47-5012,"Rotary Drill Operators, Oil and Gas","Rotary Drill Operators, Oil and Gas",0,"Building, fixing & service",-2.532,-5.5,53800,a year,2,Usually a high school diploma,FALSE
+47-5013,"Service Unit Operators, Oil and Gas","Service Unit Operators, Oil and Gas",0,"Building, fixing & service",-2.532,-6.5,47860,a year,2,Usually a high school diploma,FALSE
+47-5022,"Excavating and Loading Machine and Dragline Operators, Surface Mining","Excavating and Loading Machine and Dragline Operators, Surface Mining",0,"Building, fixing & service",-13.79,-1,NA,not in our pay data,2,Usually a high school diploma,FALSE
+47-5023,"Earth Drillers, Except Oil and Gas","Earth Drillers, Except Oil and Gas",0,"Building, fixing & service",-3.398,0,44430,a year,2,Usually a high school diploma,FALSE
+47-5032,"Explosives Workers, Ordnance Handling Experts, and Blasters","Explosives Workers, Ordnance Handling Experts, and Blasters",0,"Building, fixing & service",-5.996,-0.5,49860,a year,2,Usually a high school diploma,FALSE
+47-5041,Continuous Mining Machine Operators,Continuous Mining Machine Operators,0,"Building, fixing & service",-12.924,2.5,54520,a year,2,Usually a high school diploma,FALSE
+47-5043,"Roof Bolters, Mining","Roof Bolters, Mining",0,"Building, fixing & service",-5.13,-11,58650,a year,2,Usually a high school diploma,FALSE
+47-5044,"Loading and Moving Machine Operators, Underground Mining","Loading and Moving Machine Operators, Underground Mining",0,"Building, fixing & service",-0.8,-0.5,NA,not in our pay data,2,Usually a high school diploma,FALSE
+47-5051,"Rock Splitters, Quarry","Rock Splitters, Quarry",0,"Building, fixing & service",-3.398,-7,34750,a year,1,Little or no training needed,FALSE
+47-5071,"Roustabouts, Oil and Gas","Roustabouts, Oil and Gas",0,"Building, fixing & service",-4.264,-9.5,37580,a year,1,Little or no training needed,FALSE
+47-5081,Helpers--Extraction Workers,Helpers--Extraction Workers,0,"Building, fixing & service",-8.594,-4,36350,a year,2,Usually a high school diploma,FALSE
+49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers","First-Line Supervisors of Mechanics, Installers, and Repairers",10.15,"Building, fixing & service",10.15,-7.066,66140,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-2011,"Computer, Automated Teller, and Office Machine Repairers","Computer, Automated Teller, and Office Machine Repairers",10.67,"Building, fixing & service",10.67,0.606,38480,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-2021,"Radio, Cellular, and Tower Equipment Installers and Repairers","Radio, Cellular, and Tower Equipment Installers and Repairers",0,"Building, fixing & service",-6.862,-12,54890,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers","Telecommunications Equipment Installers and Repairers, Except Line Installers",3.33,"Building, fixing & service",3.33,9.777,56100,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-2091,Avionics Technicians,Avionics Technicians,0,"Building, fixing & service",-11.192,4.5,64140,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-2092,"Electric Motor, Power Tool, and Related Repairers","Electric Motor, Power Tool, and Related Repairers",0,"Building, fixing & service",-5.13,0,42840,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-2093,"Electrical and Electronics Installers and Repairers, Transportation Equipment","Electrical and Electronics Installers and Repairers, Transportation Equipment",0,"Building, fixing & service",-8.594,0,60340,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment","Electrical and Electronics Repairers, Commercial and Industrial Equipment",0,"Building, fixing & service",-10.326,0,58110,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-2095,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay","Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",0,"Building, fixing & service",-12.058,0,80200,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles","Electronic Equipment Installers and Repairers, Motor Vehicles",0,"Building, fixing & service",-14.656,-0.5,35590,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-2097,Audiovisual Equipment Installers and Repairers,Audiovisual Equipment Installers and Repairers,0,"Building, fixing & service",-6.862,3,38160,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-2098,Security and Fire Alarm Systems Installers,Security and Fire Alarm Systems Installers,3.03,"Building, fixing & service",3.03,-4.524,47190,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-3011,Aircraft Mechanics and Service Technicians,Aircraft Mechanics and Service Technicians,0,"Building, fixing & service",-12.924,6.5,62920,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-3021,Automotive Body and Related Repairers,Automotive Body and Related Repairers,0,"Building, fixing & service",-13.79,6,42730,a year,2,Usually a high school diploma,FALSE
+49-3022,Automotive Glass Installers and Repairers,Automotive Glass Installers and Repairers,0,"Building, fixing & service",-12.924,5.5,34170,a year,2,Usually a high school diploma,FALSE
+49-3023,Automotive Service Technicians and Mechanics,Automotive Service Technicians and Mechanics,0,"Building, fixing & service",-5.996,2.5,40710,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,Bus and Truck Mechanics and Diesel Engine Specialists,0,"Building, fixing & service",-14.656,4.5,47350,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-3041,Farm Equipment Mechanics and Service Technicians,Farm Equipment Mechanics and Service Technicians,0,"Building, fixing & service",-11.192,-1.5,40630,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-3042,"Mobile Heavy Equipment Mechanics, Except Engines","Mobile Heavy Equipment Mechanics, Except Engines",0,"Building, fixing & service",-5.996,-5.5,51920,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-3043,Rail Car Repairers,Rail Car Repairers,0,"Building, fixing & service",-5.996,-10.5,56220,a year,2,Usually a high school diploma,FALSE
+49-3051,Motorboat Mechanics and Service Technicians,Motorboat Mechanics and Service Technicians,0,"Building, fixing & service",-9.46,-9.5,40180,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-3052,Motorcycle Mechanics,Motorcycle Mechanics,0,"Building, fixing & service",-8.594,-9,36790,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,Outdoor Power Equipment and Other Small Engine Mechanics,0,"Building, fixing & service",-8.594,-10,35400,a year,2,Usually a high school diploma,FALSE
+49-3091,Bicycle Repairers,Bicycle Repairers,0,"Building, fixing & service",-4.264,1.5,28960,a year,2,Usually a high school diploma,FALSE
+49-3092,Recreational Vehicle Service Technicians,Recreational Vehicle Service Technicians,0,"Building, fixing & service",-0.8,-1.5,38160,a year,2,Usually a high school diploma,FALSE
+49-3093,Tire Repairers and Changers,Tire Repairers and Changers,0,"Building, fixing & service",-0.8,-4.5,27890,a year,2,Usually a high school diploma,FALSE
+49-9011,Mechanical Door Repairers,Mechanical Door Repairers,0,"Building, fixing & service",-4.264,-3.5,41010,a year,2,Usually a high school diploma,FALSE
+49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door","Control and Valve Installers and Repairers, Except Mechanical Door",0,"Building, fixing & service",-14.656,2.5,56070,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers","Heating, Air Conditioning, and Refrigeration Mechanics and Installers",1.91,"Building, fixing & service",1.91,2.195,47610,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9031,Home Appliance Repairers,Home Appliance Repairers,0,"Building, fixing & service",-12.058,-7,39270,a year,2,Usually a high school diploma,FALSE
+49-9041,Industrial Machinery Mechanics,Industrial Machinery Mechanics,2.39,"Building, fixing & service",2.39,11.671,52340,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9043,"Maintenance Workers, Machinery","Maintenance Workers, Machinery",0,"Building, fixing & service",-5.996,-4.5,47060,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9044,Millwrights,Millwrights,0,"Building, fixing & service",-3.398,-3,55060,a year,2,Usually a high school diploma,FALSE
+49-9045,"Refractory Materials Repairers, Except Brickmasons","Refractory Materials Repairers, Except Brickmasons",0,"Building, fixing & service",-6.862,-13,52190,a year,2,Usually a high school diploma,FALSE
+49-9051,Electrical Power-Line Installers and Repairers,Electrical Power-Line Installers and Repairers,0,"Building, fixing & service",-6.862,0,70910,a year,2,Usually a high school diploma,FALSE
+49-9052,Telecommunications Line Installers and Repairers,Telecommunications Line Installers and Repairers,0,"Building, fixing & service",-2.532,-11.5,58280,a year,2,Usually a high school diploma,FALSE
+49-9061,Camera and Photographic Equipment Repairers,Camera and Photographic Equipment Repairers,4.12,"Building, fixing & service",4.12,8.195,40620,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9062,Medical Equipment Repairers,Medical Equipment Repairers,0,"Building, fixing & service",-11.192,-9.5,49210,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9063,Musical Instrument Repairers and Tuners,Musical Instrument Repairers and Tuners,0,"Building, fixing & service",-10.326,-11,36330,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9064,Watch and Clock Repairers,Watch and Clock Repairers,0,"Building, fixing & service",-0.8,-8.5,39910,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9071,"Maintenance and Repair Workers, General","Maintenance and Repair Workers, General",0,"Building, fixing & service",-11.192,-8.5,38300,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9081,Wind Turbine Service Technicians,Wind Turbine Service Technicians,0,"Building, fixing & service",-0.8,-13.5,54370,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers","Coin, Vending, and Amusement Machine Servicers and Repairers",0,"Building, fixing & service",-5.13,1,34560,a year,2,Usually a high school diploma,FALSE
+49-9092,Commercial Divers,Commercial Divers,0,"Building, fixing & service",-7.728,1.5,49140,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9094,Locksmiths and Safe Repairers,Locksmiths and Safe Repairers,0,"Building, fixing & service",-11.192,-7.5,41450,a year,2,Usually a high school diploma,FALSE
+49-9095,Manufactured Building and Mobile Home Installers,Manufactured Building and Mobile Home Installers,0,"Building, fixing & service",-9.46,-7.5,32040,a year,2,Usually a high school diploma,FALSE
+49-9096,Riggers,Riggers,0,"Building, fixing & service",-4.264,-8.5,50370,a year,2,Usually a high school diploma,FALSE
+49-9097,Signal and Track Switch Repairers,Signal and Track Switch Repairers,0,"Building, fixing & service",-4.264,-13.5,70490,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+49-9098,"Helpers--Installation, Maintenance, and Repair Workers","Helpers--Installation, Maintenance, and Repair Workers",0,"Building, fixing & service",-9.46,-4.5,29450,a year,2,Usually a high school diploma,FALSE
+49-9099,"Installation, Maintenance, and Repair Workers, All Other","Installation, Maintenance, and Repair Workers, All Other",0,"Building, fixing & service",-10.326,-6,39320,a year,2,Usually a high school diploma,FALSE
+51-1011,First-Line Supervisors of Production and Operating Workers,First-Line Supervisors of Production and Operating Workers,0,"Building, fixing & service",-13.79,-3,60420,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-2011,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers","Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",4.94,"Building, fixing & service",4.94,-6.326,53340,a year,2,Usually a high school diploma,FALSE
+51-2021,"Coil Winders, Tapers, and Finishers","Coil Winders, Tapers, and Finishers",0,"Building, fixing & service",-2.532,0.5,34400,a year,2,Usually a high school diploma,FALSE
+51-2031,Engine and Other Machine Assemblers,Engine and Other Machine Assemblers,0,"Building, fixing & service",-9.46,-0.5,44380,a year,2,Usually a high school diploma,FALSE
+51-2041,Structural Metal Fabricators and Fitters,Structural Metal Fabricators and Fitters,0,"Building, fixing & service",-3.398,-13,39290,a year,2,Usually a high school diploma,FALSE
+51-2051,Fiberglass Laminators and Fabricators,Fiberglass Laminators and Fabricators,0,"Building, fixing & service",-12.058,-2,34500,a year,2,Usually a high school diploma,FALSE
+51-2061,Timing Device Assemblers and Adjusters,Timing Device Assemblers and Adjusters,3.92,"Building, fixing & service",3.92,-3.792,34650,a year,2,Usually a high school diploma,FALSE
+51-3011,Bakers,Bakers,0,"Building, fixing & service",-10.326,4,26520,a year,2,Usually a high school diploma,FALSE
+51-3021,Butchers and Meat Cutters,Butchers and Meat Cutters,0,"Building, fixing & service",-3.398,1,31580,a year,2,Usually a high school diploma,FALSE
+51-3022,"Meat, Poultry, and Fish Cutters and Trimmers","Meat, Poultry, and Fish Cutters and Trimmers",0,"Building, fixing & service",-8.594,-7,26950,a year,1,Little or no training needed,FALSE
+51-3023,Slaughterers and Meat Packers,Slaughterers and Meat Packers,0,"Building, fixing & service",-2.532,-8.5,28260,a year,2,Usually a high school diploma,FALSE
+51-3091,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders","Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",0,"Building, fixing & service",-13.79,-4,30840,a year,2,Usually a high school diploma,FALSE
+51-3092,Food Batchmakers,Food Batchmakers,0,"Building, fixing & service",-12.058,-3,29720,a year,2,Usually a high school diploma,FALSE
+51-3093,Food Cooking Machine Operators and Tenders,Food Cooking Machine Operators and Tenders,0,"Building, fixing & service",-5.996,-1.5,30120,a year,2,Usually a high school diploma,FALSE
+51-4021,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic","Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-10.326,-1,35150,a year,2,Usually a high school diploma,FALSE
+51-4022,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic","Forging Machine Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-3.398,-1,38900,a year,2,Usually a high school diploma,FALSE
+51-4023,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic","Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-5.996,-12.5,38650,a year,2,Usually a high school diploma,FALSE
+51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic","Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-12.058,1,34460,a year,2,Usually a high school diploma,FALSE
+51-4032,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-14.656,0.5,38020,a year,2,Usually a high school diploma,FALSE
+51-4033,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-11.192,-4.5,34850,a year,2,Usually a high school diploma,FALSE
+51-4034,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-5.13,-3,39180,a year,2,Usually a high school diploma,FALSE
+51-4035,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic","Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-6.862,-6,43590,a year,2,Usually a high school diploma,FALSE
+51-4041,Machinists,Machinists,0,"Building, fixing & service",-6.862,-5,43630,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-4051,Metal-Refining Furnace Operators and Tenders,Metal-Refining Furnace Operators and Tenders,0,"Building, fixing & service",-10.326,-9,41220,a year,2,Usually a high school diploma,FALSE
+51-4052,"Pourers and Casters, Metal","Pourers and Casters, Metal",0,"Building, fixing & service",-3.398,-5,37730,a year,2,Usually a high school diploma,FALSE
+51-4061,"Model Makers, Metal and Plastic","Model Makers, Metal and Plastic",0,"Building, fixing & service",-8.594,-8,56130,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-4062,"Patternmakers, Metal and Plastic","Patternmakers, Metal and Plastic",0,"Building, fixing & service",-4.264,-5.5,45840,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-4071,Foundry Mold and Coremakers,Foundry Mold and Coremakers,0,"Building, fixing & service",-14.656,-4.5,35430,a year,2,Usually a high school diploma,FALSE
+51-4072,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic","Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-7.728,-7.5,31480,a year,2,Usually a high school diploma,FALSE
+51-4081,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-4.264,-4.5,35390,a year,2,Usually a high school diploma,FALSE
+51-4111,Tool and Die Makers,Tool and Die Makers,0,"Building, fixing & service",-1.666,-10,52750,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-4121,"Welders, Cutters, Solderers, and Brazers","Welders, Cutters, Solderers, and Brazers",0,"Building, fixing & service",-0.8,-10.5,41380,a year,2,Usually a high school diploma,FALSE
+51-4122,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders","Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",0,"Building, fixing & service",-0.8,-11.5,37670,a year,2,Usually a high school diploma,FALSE
+51-4191,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic","Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-5.996,-2.5,37520,a year,2,Usually a high school diploma,FALSE
+51-4192,"Layout Workers, Metal and Plastic","Layout Workers, Metal and Plastic",0,"Building, fixing & service",-3.398,-2,47900,a year,2,Usually a high school diploma,FALSE
+51-4193,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic","Plating Machine Setters, Operators, and Tenders, Metal and Plastic",0,"Building, fixing & service",-6.862,-10,32420,a year,2,Usually a high school diploma,FALSE
+51-4194,"Tool Grinders, Filers, and Sharpeners","Tool Grinders, Filers, and Sharpeners",0,"Building, fixing & service",-2.532,-14.5,38140,a year,2,Usually a high school diploma,FALSE
+51-5111,Prepress Technicians and Workers,Prepress Technicians and Workers,10.18,"Building, fixing & service",10.18,7.113,40410,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-5112,Printing Press Operators,Printing Press Operators,0,"Building, fixing & service",-5.996,-9.5,36220,a year,2,Usually a high school diploma,FALSE
+51-5113,Print Binding and Finishing Workers,Print Binding and Finishing Workers,0,"Building, fixing & service",-5.13,-8,32890,a year,2,Usually a high school diploma,FALSE
+51-6011,Laundry and Dry-Cleaning Workers,Laundry and Dry-Cleaning Workers,0,"Building, fixing & service",-4.264,-2.5,23210,a year,1,Little or no training needed,FALSE
+51-6021,"Pressers, Textile, Garment, and Related Materials","Pressers, Textile, Garment, and Related Materials",0,"Building, fixing & service",-4.264,-6.5,23350,a year,1,Little or no training needed,FALSE
+51-6031,Sewing Machine Operators,Sewing Machine Operators,0,"Building, fixing & service",-4.264,-11.5,25030,a year,1,Little or no training needed,FALSE
+51-6041,Shoe and Leather Workers and Repairers,Shoe and Leather Workers and Repairers,0,"Building, fixing & service",-1.666,-5,28840,a year,2,Usually a high school diploma,FALSE
+51-6042,Shoe Machine Operators and Tenders,Shoe Machine Operators and Tenders,0,"Building, fixing & service",-2.532,-7.5,30430,a year,2,Usually a high school diploma,FALSE
+51-6051,"Sewers, Hand","Sewers, Hand",0,"Building, fixing & service",-3.398,-9,28650,a year,1,Little or no training needed,FALSE
+51-6052,"Tailors, Dressmakers, and Custom Sewers","Tailors, Dressmakers, and Custom Sewers",3.42,"Building, fixing & service",3.42,-10.732,31000,a year,2,Usually a high school diploma,FALSE
+51-6061,Textile Bleaching and Dyeing Machine Operators and Tenders,Textile Bleaching and Dyeing Machine Operators and Tenders,2.11,"Building, fixing & service",2.11,0.456,28780,a year,2,Usually a high school diploma,FALSE
+51-6062,"Textile Cutting Machine Setters, Operators, and Tenders","Textile Cutting Machine Setters, Operators, and Tenders",1.52,"Building, fixing & service",1.52,1.274,28220,a year,2,Usually a high school diploma,FALSE
+51-6063,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders","Textile Knitting and Weaving Machine Setters, Operators, and Tenders",3.2,"Building, fixing & service",3.2,-7.741,29160,a year,2,Usually a high school diploma,FALSE
+51-6064,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders","Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",0,"Building, fixing & service",-2.532,-12.5,28920,a year,2,Usually a high school diploma,FALSE
+51-6091,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers","Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",0,"Building, fixing & service",-14.656,-1.5,34200,a year,2,Usually a high school diploma,FALSE
+51-6092,Fabric and Apparel Patternmakers,Fabric and Apparel Patternmakers,0,"Building, fixing & service",-8.594,-1,40560,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-6093,Upholsterers,Upholsterers,0,"Building, fixing & service",-1.666,-14,34480,a year,2,Usually a high school diploma,FALSE
+51-7011,Cabinetmakers and Bench Carpenters,Cabinetmakers and Bench Carpenters,0,"Building, fixing & service",-6.862,2,34740,a year,2,Usually a high school diploma,FALSE
+51-7021,Furniture Finishers,Furniture Finishers,0,"Building, fixing & service",-12.058,-4,31950,a year,2,Usually a high school diploma,FALSE
+51-7031,"Model Makers, Wood","Model Makers, Wood",0,"Building, fixing & service",-11.192,-10.5,53100,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-7032,"Patternmakers, Wood","Patternmakers, Wood",3.01,"Building, fixing & service",3.01,3.343,60940,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-7041,"Sawing Machine Setters, Operators, and Tenders, Wood","Sawing Machine Setters, Operators, and Tenders, Wood",0,"Building, fixing & service",-5.13,-12,29500,a year,2,Usually a high school diploma,FALSE
+51-7042,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing","Woodworking Machine Setters, Operators, and Tenders, Except Sawing",0,"Building, fixing & service",-0.8,-14.5,29730,a year,2,Usually a high school diploma,FALSE
+51-8011,Nuclear Power Reactor Operators,Nuclear Power Reactor Operators,0,"Building, fixing & service",-5.996,-6.5,94350,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-8012,Power Distributors and Dispatchers,Power Distributors and Dispatchers,0,"Building, fixing & service",-7.728,-11.5,86410,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-8013,Power Plant Operators,Power Plant Operators,2.57,"Building, fixing & service",2.57,1.344,79610,a year,2,Usually a high school diploma,FALSE
+51-8021,Stationary Engineers and Boiler Operators,Stationary Engineers and Boiler Operators,0,"Building, fixing & service",-3.398,-12,60440,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-8031,Water and Wastewater Treatment Plant and System Operators,Water and Wastewater Treatment Plant and System Operators,0,"Building, fixing & service",-0.8,-9.5,46780,a year,2,Usually a high school diploma,FALSE
+51-8091,Chemical Plant and System Operators,Chemical Plant and System Operators,0,"Building, fixing & service",-14.656,3.5,62060,a year,2,Usually a high school diploma,FALSE
+51-8092,Gas Plant Operators,Gas Plant Operators,7.23,"Building, fixing & service",7.23,0,71070,a year,2,Usually a high school diploma,FALSE
+51-8093,"Petroleum Pump System Operators, Refinery Operators, and Gaugers","Petroleum Pump System Operators, Refinery Operators, and Gaugers",4.05,"Building, fixing & service",4.05,7.166,70860,a year,2,Usually a high school diploma,FALSE
+51-8099,"Plant and System Operators, All Other","Plant and System Operators, All Other",0,"Building, fixing & service",-8.594,-12,57100,a year,2,Usually a high school diploma,FALSE
+51-9011,Chemical Equipment Operators and Tenders,Chemical Equipment Operators and Tenders,0,"Building, fixing & service",-12.058,3,48770,a year,2,Usually a high school diploma,FALSE
+51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders","Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",0,"Building, fixing & service",-4.264,-10.5,40810,a year,2,Usually a high school diploma,FALSE
+51-9021,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders","Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",4.25,"Building, fixing & service",4.25,0.222,36400,a year,2,Usually a high school diploma,FALSE
+51-9022,"Grinding and Polishing Workers, Hand","Grinding and Polishing Workers, Hand",0,"Building, fixing & service",-5.13,-2,29550,a year,2,Usually a high school diploma,FALSE
+51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders","Mixing and Blending Machine Setters, Operators, and Tenders",0,"Building, fixing & service",-9.46,-8.5,37210,a year,2,Usually a high school diploma,FALSE
+51-9031,"Cutters and Trimmers, Hand","Cutters and Trimmers, Hand",0,"Building, fixing & service",-5.996,0.5,29390,a year,1,Little or no training needed,FALSE
+51-9032,"Cutting and Slicing Machine Setters, Operators, and Tenders","Cutting and Slicing Machine Setters, Operators, and Tenders",3.21,"Building, fixing & service",3.21,7.78,34620,a year,2,Usually a high school diploma,FALSE
+51-9041,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders","Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",0,"Building, fixing & service",-12.924,-1.5,35120,a year,2,Usually a high school diploma,FALSE
+51-9051,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders","Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",0,"Building, fixing & service",-7.728,-2.5,39160,a year,2,Usually a high school diploma,FALSE
+51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers","Inspectors, Testers, Sorters, Samplers, and Weighers",3.24,"Building, fixing & service",3.24,-8.74,38250,a year,2,Usually a high school diploma,FALSE
+51-9071,Jewelers and Precious Stone and Metal Workers,Jewelers and Precious Stone and Metal Workers,0,"Building, fixing & service",-7.728,-4.5,39440,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-9081,Dental Laboratory Technicians,Dental Laboratory Technicians,0,"Building, fixing & service",-13.79,1,40440,a year,2,Usually a high school diploma,FALSE
+51-9082,Medical Appliance Technicians,Medical Appliance Technicians,0,"Building, fixing & service",-7.728,-6.5,39190,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+51-9083,Ophthalmic Laboratory Technicians,Ophthalmic Laboratory Technicians,0,"Building, fixing & service",-9.46,-10.5,31830,a year,2,Usually a high school diploma,FALSE
+51-9111,Packaging and Filling Machine Operators and Tenders,Packaging and Filling Machine Operators and Tenders,0,"Building, fixing & service",-6.862,-8,30160,a year,2,Usually a high school diploma,FALSE
+51-9123,"Painting, Coating, and Decorating Workers","Painting, Coating, and Decorating Workers",0,"Building, fixing & service",-1.666,-2,31050,a year,1,Little or no training needed,FALSE
+51-9124,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders","Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",0,"Building, fixing & service",-13.79,3,34800,a year,2,Usually a high school diploma,FALSE
+51-9141,Semiconductor Processing Technicians,Semiconductor Processing Technicians,0,"Building, fixing & service",-1.666,-4,37270,a year,2,Usually a high school diploma,FALSE
+51-9151,Photographic Process Workers and Processing Machine Operators,Photographic Process Workers and Processing Machine Operators,1.08,"Building, fixing & service",1.08,3.86,29180,a year,2,Usually a high school diploma,FALSE
+51-9161,Computer Numerically Controlled Tool Operators,Computer Numerically Controlled Tool Operators,2.15,"Building, fixing & service",2.15,7.68,NA,not in our pay data,2,Usually a high school diploma,FALSE
+51-9162,Computer Numerically Controlled Tool Programmers,Computer Numerically Controlled Tool Programmers,12.07,"Building, fixing & service",12.07,0.925,NA,not in our pay data,2,Usually a high school diploma,FALSE
+51-9191,Adhesive Bonding Machine Operators and Tenders,Adhesive Bonding Machine Operators and Tenders,0,"Building, fixing & service",-9.46,5.5,33820,a year,2,Usually a high school diploma,FALSE
+51-9192,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders","Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",0,"Building, fixing & service",-11.192,2.5,30790,a year,2,Usually a high school diploma,FALSE
+51-9193,Cooling and Freezing Equipment Operators and Tenders,Cooling and Freezing Equipment Operators and Tenders,0,"Building, fixing & service",-4.264,0.5,32410,a year,2,Usually a high school diploma,FALSE
+51-9194,Etchers and Engravers,Etchers and Engravers,0,"Building, fixing & service",-7.728,-0.5,31330,a year,2,Usually a high school diploma,FALSE
+51-9195,"Molders, Shapers, and Casters, Except Metal and Plastic","Molders, Shapers, and Casters, Except Metal and Plastic",0,"Building, fixing & service",-10.326,-10,33340,a year,2,Usually a high school diploma,FALSE
+51-9196,"Paper Goods Machine Setters, Operators, and Tenders","Paper Goods Machine Setters, Operators, and Tenders",0,"Building, fixing & service",-9.46,-11.5,38730,a year,2,Usually a high school diploma,FALSE
+51-9197,Tire Builders,Tire Builders,0,"Building, fixing & service",-1.666,-9,46630,a year,2,Usually a high school diploma,FALSE
+51-9198,Helpers--Production Workers,Helpers--Production Workers,3.93,"Building, fixing & service",3.93,-4.96,27730,a year,2,Usually a high school diploma,FALSE
+53-1041,Aircraft Cargo Handling Supervisors,Aircraft Cargo Handling Supervisors,0,"Building, fixing & service",-12.924,7.5,48610,a year,2,Usually a high school diploma,FALSE
+53-2011,Airline pilot,"Airline Pilots, Copilots, and Flight Engineers",0,"Building, fixing & service",-12.058,6,140340,a year,4,Usually a 4-year college degree,TRUE
+53-2012,Commercial Pilots,Commercial Pilots,0,"Building, fixing & service",-10.326,2,82240,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+53-2021,Air Traffic Controllers,Air Traffic Controllers,0,"Building, fixing & service",-12.058,7,124540,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+53-2022,Airfield Operations Specialists,Airfield Operations Specialists,4.76,"Building, fixing & service",4.76,-4.334,52200,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+53-2031,Flight Attendants,Flight Attendants,9.13,"Building, fixing & service",9.13,2.268,56000,a year,2,Usually a high school diploma,FALSE
+53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians","Ambulance Drivers and Attendants, Except Emergency Medical Technicians",0,"Building, fixing & service",-11.192,5.5,25750,a year,2,Usually a high school diploma,FALSE
+53-3031,Driver/Sales Workers,Driver/Sales Workers,2.81,"Building, fixing & service",2.81,5.827,24700,a year,2,Usually a high school diploma,FALSE
+53-3032,Heavy and Tractor-Trailer Truck Drivers,Heavy and Tractor-Trailer Truck Drivers,0,"Building, fixing & service",-12.924,-5.5,43680,a year,2,Usually a high school diploma,FALSE
+53-3033,Light Truck Drivers,Light Truck Drivers,0,"Building, fixing & service",-1.666,-1,32810,a year,2,Usually a high school diploma,FALSE
+53-3051,"Bus Drivers, School","Bus Drivers, School",0,"Building, fixing & service",-7.728,2.5,NA,not in our pay data,2,Usually a high school diploma,FALSE
+53-3052,"Bus Drivers, Transit and Intercity","Bus Drivers, Transit and Intercity",0,"Building, fixing & service",-11.192,3.5,42080,a year,2,Usually a high school diploma,FALSE
+53-3053,Shuttle Drivers and Chauffeurs,Shuttle Drivers and Chauffeurs,0,"Building, fixing & service",-0.8,-2.5,NA,not in our pay data,2,Usually a high school diploma,FALSE
+53-3054,Taxi Drivers,Taxi Drivers,0,"Building, fixing & service",-0.8,-3.5,NA,not in our pay data,2,Usually a high school diploma,FALSE
+53-4011,Locomotive Engineers,Locomotive Engineers,0,"Building, fixing & service",-10.326,-7,62100,a year,2,Usually a high school diploma,FALSE
+53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers","Rail Yard Engineers, Dinkey Operators, and Hostlers",0,"Building, fixing & service",-5.13,-9,52630,a year,2,Usually a high school diploma,FALSE
+53-4022,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers","Railroad Brake, Signal, and Switch Operators and Locomotive Firers",0,"Building, fixing & service",-3.398,-6,NA,not in our pay data,2,Usually a high school diploma,FALSE
+53-4031,Railroad Conductors and Yardmasters,Railroad Conductors and Yardmasters,0,"Building, fixing & service",-2.532,-4.5,62930,a year,2,Usually a high school diploma,FALSE
+53-4041,Subway and Streetcar Operators,Subway and Streetcar Operators,0,"Building, fixing & service",-3.398,-14,68170,a year,2,Usually a high school diploma,FALSE
+53-5011,Sailors and Marine Oilers,Sailors and Marine Oilers,0,"Building, fixing & service",-5.996,-13.5,40900,a year,2,Usually a high school diploma,FALSE
+53-5021,"Captains, Mates, and Pilots of Water Vessels","Captains, Mates, and Pilots of Water Vessels",0,"Building, fixing & service",-10.326,3,69180,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+53-5022,Motorboat Operators,Motorboat Operators,0,"Building, fixing & service",-6.862,-7,50290,a year,2,Usually a high school diploma,FALSE
+53-5031,Ship Engineers,Ship Engineers,0,"Building, fixing & service",-3.398,-10,71130,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+53-6011,Bridge and Lock Tenders,Bridge and Lock Tenders,0,"Building, fixing & service",-12.058,4,50320,a year,2,Usually a high school diploma,FALSE
+53-6021,Parking Attendants,Parking Attendants,0,"Building, fixing & service",-5.996,-7.5,23870,a year,2,Usually a high school diploma,FALSE
+53-6031,Automotive and Watercraft Service Attendants,Automotive and Watercraft Service Attendants,0,"Building, fixing & service",-12.058,5,24200,a year,2,Usually a high school diploma,FALSE
+53-6041,Traffic Technicians,Traffic Technicians,0,"Building, fixing & service",-1.666,-11,46570,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+53-6051,Transportation Inspectors,Transportation Inspectors,0,"Building, fixing & service",-1.666,-12,73780,a year,4,Usually a 4-year college degree,FALSE
+53-6061,Passenger Attendants,Passenger Attendants,11.69,"Building, fixing & service",11.69,0,26760,a year,2,Usually a high school diploma,FALSE
+53-7011,Conveyor Operators and Tenders,Conveyor Operators and Tenders,0,"Building, fixing & service",-12.058,2,32980,a year,1,Little or no training needed,FALSE
+53-7021,Crane and Tower Operators,Crane and Tower Operators,0,"Building, fixing & service",-14.656,1.5,54140,a year,3,"Usually job training, trade school or a 2-year degree",FALSE
+53-7031,Dredge Operators,Dredge Operators,0,"Building, fixing & service",-12.924,0.5,45260,a year,2,Usually a high school diploma,FALSE
+53-7041,Hoist and Winch Operators,Hoist and Winch Operators,0,"Building, fixing & service",-12.924,-7.5,45490,a year,2,Usually a high school diploma,FALSE
+53-7051,Industrial Truck and Tractor Operators,Industrial Truck and Tractor Operators,0,"Building, fixing & service",-11.192,-6.5,34750,a year,2,Usually a high school diploma,FALSE
+53-7061,Cleaners of Vehicles and Equipment,Cleaners of Vehicles and Equipment,0,"Building, fixing & service",-8.594,2,24530,a year,2,Usually a high school diploma,FALSE
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand","Laborers and Freight, Stock, and Material Movers, Hand",0,"Building, fixing & service",-6.862,-4,28260,a year,2,Usually a high school diploma,FALSE
+53-7063,Machine Feeders and Offbearers,Machine Feeders and Offbearers,0,"Building, fixing & service",-7.728,-5.5,29560,a year,2,Usually a high school diploma,FALSE
+53-7064,"Packers and Packagers, Hand","Packers and Packagers, Hand",0,"Building, fixing & service",-5.13,-6,24580,a year,2,Usually a high school diploma,FALSE
+53-7065,Stockers and Order Fillers,Stockers and Order Fillers,0,"Building, fixing & service",-1.666,-6,NA,not in our pay data,2,Usually a high school diploma,FALSE
+53-7071,Gas Compressor and Gas Pumping Station Operators,Gas Compressor and Gas Pumping Station Operators,0,"Building, fixing & service",-13.79,-5,65210,a year,2,Usually a high school diploma,FALSE
+53-7072,"Pump Operators, Except Wellhead Pumpers","Pump Operators, Except Wellhead Pumpers",0,"Building, fixing & service",-7.728,-12.5,44380,a year,2,Usually a high school diploma,FALSE
+53-7073,Wellhead Pumpers,Wellhead Pumpers,0,"Building, fixing & service",-0.8,-12.5,53490,a year,2,Usually a high school diploma,FALSE
+53-7081,Refuse and Recyclable Material Collectors,Refuse and Recyclable Material Collectors,0,"Building, fixing & service",-5.996,-11.5,37260,a year,2,Usually a high school diploma,FALSE
+53-7121,"Tank Car, Truck, and Ship Loaders","Tank Car, Truck, and Ship Loaders",0,"Building, fixing & service",-2.532,-10.5,38220,a year,2,Usually a high school diploma,FALSE
