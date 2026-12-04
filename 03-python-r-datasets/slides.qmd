@@ -129,6 +129,22 @@ Each job is a list of tasks. In our data, one row is one task in one job: about 
 Data: Anthropic Economic Index (Anthropic makes Claude) and U.S. Department of Labor job tasks and pay.
 :::
 
+## A college swim team finder
+
+Pick your event and your best time. See which college teams swim that fast.
+
+<https://gpilgrim.shinyapps.io/SwimmingProject-Click/>
+
+Men's 100 free in 46 to 49 seconds, Division III, Pacific region: which teams swim this fast?
+
+::: {.fragment}
+17 teams, 9 of them in California.
+:::
+
+::: aside
+By Greg Pilgrim, from the [Shiny gallery](https://shiny.posit.co/r/gallery/education/ncaa-swim-team-finder/). Built in R.
+:::
+
 ## A dashboard built with high school students
 
 Two of the three people who built this were in high school.
