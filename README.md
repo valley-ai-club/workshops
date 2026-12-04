@@ -3,7 +3,7 @@
 Lessons, exercises, and starter files for the [Valley AI Club](https://valleyaiclub.org/)
 AI & data science workshop series, for students in grades 7–12.
 
-Each workshop is **2 hours** of teaching and hands-on practice.
+Each workshop is **2 hours**.
 No coding experience is needed.
 
 ## Workshops
